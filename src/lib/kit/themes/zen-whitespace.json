@@ -1,0 +1,180 @@
+{
+  "id": "zen-whitespace",
+  "name": "留白禅意",
+  "accent": "#4A5D52",
+  "colors": {
+    "主色调（墨绿）": "#4A5D52",
+    "标题色": "#2B2B2B",
+    "正文色": "#525252",
+    "辅助文字色": "#A3A3A3",
+    "细线色": "#E8E8E8",
+    "底色": "#FFFFFF",
+    "下划线标记色": "#B5C8BC",
+    "荧光笔色": "#D6E4DC",
+    "标签底色": "#EEF3F0",
+    "标签文字色": "#3D5046"
+  },
+  "colorTokens": {
+    "accent": "#4A5D52",
+    "text": "#2B2B2B",
+    "textMuted": "#A3A3A3",
+    "border": "#E8E8E8"
+  },
+  "map": {
+    "cover": null,
+    "intro": {
+      "key": "2",
+      "title": "## 组件 2 开头引言卡片（纯白 + 居中细线上下边 + 衬线大字金句）",
+      "html": "<section style=\"margin: 32px 16px 48px;padding: 40px 24px;border-top: 1px solid {{t.border}};border-bottom: 1px solid {{t.border}};text-align: center;\">\n  <p style=\"font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 19px;font-weight: 600;color: {{t.text}};margin: 0 0 28px;line-height: 1.85;letter-spacing: 0.8px;\">\n    <span leaf=\"\">{{内容}}</span><span leaf=\"\">留白让文字自己呼吸。</span>\n  </p>\n  <p style=\"font-size: 12px;color: {{t.textMuted}};margin: 0;letter-spacing: 1.5px;\">\n    <span leaf=\"\">—— 作者名（按文章作者/主题而定）</span>\n  </p>\n</section>",
+      "params": [
+        "内容"
+      ],
+      "variants": 1
+    },
+    "heading": {
+      "key": "5",
+      "title": "## 组件 5 章节标题组件（小号墨绿英文 + 大号衬线中文 + 短细线）",
+      "html": "<section style=\"margin-top: 64px;margin-bottom: 32px;padding: 0 16px;\">\n  <p style=\"font-size: 10px;color: {{t.accent}};font-weight: 600;letter-spacing: 4px;margin: 0 0 10px;text-transform: uppercase;\">\n    <span leaf=\"\">01 · CHAPTER ONE</span>\n  </p>\n  <h3 style=\"font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 22px;font-weight: 700;color: {{t.text}};margin: 0 0 16px;letter-spacing: 0.5px;line-height: 1.4;\">\n    <span leaf=\"\">{{内容}}</span>\n  </h3>\n  <section style=\"width: 40px;height: 2px;background: {{t.accent}};\">\n    <span leaf=\"\"><br></span>\n  </section>\n\n  <!-- 本章节正文内容放在这里 -->\n\n</section>",
+      "params": [
+        "内容"
+      ],
+      "variants": 2
+    },
+    "toc": {
+      "key": "3",
+      "title": "## 组件 3 前言导读区域（极简目录）",
+      "html": "<section style=\"padding: 0 16px 48px;\">\n  <p style=\"font-size: 11px;color: {{t.textMuted}};margin: 0 0 20px;letter-spacing: 2px;text-transform: uppercase;\">\n    <span leaf=\"\">本文脉络</span>\n  </p>\n  <section style=\"border-top: 1px solid {{t.border}};\">\n    <section style=\"display: flex;\">\n      <section style=\"flex: 1;padding: 18px 12px 18px 0;border-bottom: 1px solid {{t.border}};border-right: 1px solid {{t.border}};margin-right: 16px;\">\n        <p style=\"font-size: 11px;color: {{t.accent}};font-weight: 600;margin: 0 0 6px;letter-spacing: 1px;\"><span leaf=\"\">01</span></p>\n        <p style=\"font-size: 13px;color: {{t.text}};margin: 0;font-weight: 500;line-height: 1.5;\"><span leaf=\"\">{{内容}}</span></p>\n      </section>\n      <section style=\"flex: 1;padding: 18px 12px 18px 0;border-bottom: 1px solid {{t.border}};border-right: 1px solid {{t.border}};margin-right: 16px;\">\n        <p style=\"font-size: 11px;color: {{t.accent}};font-weight: 600;margin: 0 0 6px;letter-spacing: 1px;\"><span leaf=\"\">02</span></p>\n        <p style=\"font-size: 13px;color: {{t.text}};margin: 0;font-weight: 500;line-height: 1.5;\"><span leaf=\"\">第二个要点</span></p>\n      </section>\n      <section style=\"flex: 1;padding: 18px 0 18px 0;border-bottom: 1px solid {{t.border}};\">\n        <p style=\"font-size: 11px;color: {{t.accent}};font-weight: 600;margin: 0 0 6px;letter-spacing: 1px;\"><span leaf=\"\">03</span></p>\n        <p style=\"font-size: 13px;color: {{t.text}};margin: 0;font-weight: 500;line-height: 1.5;\"><span leaf=\"\">第三个要点</span></p>\n      </section>\n    </section>\n  </section>\n</section>",
+      "params": [
+        "内容"
+      ],
+      "variants": 1
+    },
+    "quote": {
+      "key": "8a",
+      "title": "### 8a. 居中衬线大字引用（核心金句，视觉焦点最强）",
+      "html": "<section style=\"margin: 40px 16px;padding: 36px 20px;border-top: 1px solid {{t.border}};border-bottom: 1px solid {{t.border}};text-align: center;\">\n  <p style=\"font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 17px;font-weight: 600;color: {{t.text}};margin: 0;line-height: 1.9;letter-spacing: 0.8px;\">\n    <span leaf=\"\">{{内容}}</span>\n  </p>\n</section>",
+      "params": [
+        "内容"
+      ],
+      "variants": 1
+    },
+    "stats": {
+      "key": "12",
+      "title": "## 组件 12 数据/要点卡片组",
+      "html": "<section style=\"display: flex;margin: 0 16px 32px;\">\n  <section style=\"flex: 1;border: 1px solid {{t.border}};padding: 24px 16px;margin-right: 12px;text-align: center;\">\n    <p style=\"font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 32px;font-weight: 700;color: {{t.text}};margin: 0 0 8px;line-height: 1;\"><span leaf=\"\">14亿</span></p>\n    <p style=\"font-size: 11px;color: {{t.textMuted}};margin: 0;letter-spacing: 1px;\"><span leaf=\"\">{{内容}}</span></p>\n  </section>\n  <section style=\"flex: 1;border: 1px solid {{t.border}};padding: 24px 16px;text-align: center;\">\n    <p style=\"font-family: 'Noto Serif SC', Georgia, 'Times New Roman', serif;font-size: 32px;font-weight: 700;color: {{t.text}};margin: 0 0 8px;line-height: 1;\"><span leaf=\"\">3步</span></p>\n    <p style=\"font-size: 11px;color: {{t.textMuted}};margin: 0;letter-spacing: 1px;\"><span leaf=\"\">快速接入</span></p>\n  </section>\n</section>",
+      "params": [
+        "内容"
+      ],
+      "variants": 2
+    },
+    "gallery": {
+      "key": "10",
+      "title": "## 组件 10 图片容器",
+      "html": "<section style=\"margin: 0 16px 10px;border: 1px solid {{t.border}};\">\n  <section style=\"margin: 0;overflow: hidden;\">\n    <span leaf=\"\"><img src=\"图片URL\" style=\"max-width: 100%;display: block;\"></span>\n  </section>\n</section>",
+      "params": [],
+      "variants": 2
+    },
+    "dialogue": null,
+    "divider": {
+      "key": "4",
+      "title": "## 组件 4 章节分割线（1px 极细线，超大留白）",
+      "html": "<section style=\"padding: 0 16px;\">\n  <section style=\"height: 1px;background: {{t.border}};margin: 64px 0 0;\">\n    <span leaf=\"\"><br></span>\n  </section>\n</section>",
+      "params": [],
+      "variants": 1
+    },
+    "note": {
+      "key": "9",
+      "title": "## 组件 9 提示块（左竖条 + 小标签 + 大留白）",
+      "html": "<section style=\"margin: 0 16px 32px;padding: 18px 20px;border-left: 2px solid {{t.accent}};\">\n  <p style=\"font-size: 10px;color: {{t.accent}};font-weight: 600;letter-spacing: 2px;margin: 0 0 8px;text-transform: uppercase;\">\n    <span leaf=\"\">NOTE</span>\n  </p>\n  <p style=\"font-size: 14px;color: {{t.text}};margin: 0;line-height: 1.9;\">\n    <span leaf=\"\">{{内容}}</span>\n  </p>\n</section>",
+      "params": [
+        "内容"
+      ],
+      "variants": 1
+    },
+    "list": null
+  },
+  "skeleton": [
+    {
+      "n": 1,
+      "slot": "intro",
+      "note": "1. 开头引言卡片（纯白 + 上下细线 + 衬线大字）"
+    },
+    {
+      "n": 2,
+      "slot": "body",
+      "note": "2. 前言正文（开场白）"
+    },
+    {
+      "n": 3,
+      "slot": "toc",
+      "note": "3. 目录导读"
+    },
+    {
+      "n": 4,
+      "slot": "body",
+      "note": "4. 章节分割线"
+    },
+    {
+      "n": 5,
+      "slot": "body",
+      "note": "5. 第一章"
+    },
+    {
+      "n": 6,
+      "slot": "body",
+      "note": "6. 章节分割线"
+    },
+    {
+      "n": 7,
+      "slot": "body",
+      "note": "7. 第二章"
+    },
+    {
+      "n": 8,
+      "slot": "body",
+      "note": "8. 章节分割线"
+    },
+    {
+      "n": 9,
+      "slot": "body",
+      "note": "9. 结语章节"
+    },
+    {
+      "n": 10,
+      "slot": "body",
+      "note": "10. END 分割线"
+    },
+    {
+      "n": 11,
+      "slot": "cta",
+      "note": "11. 尾部签名"
+    }
+  ],
+  "recipes": {
+    "观点/深度随笔（本主题最佳场景）": [
+      "正文 6 + 居中衬线引用 8a + 加粗结论段 11",
+      "极细线旁注 8c"
+    ],
+    "生活/情感/禅意冥想": [
+      "正文 6 + 居中衬线引用 8a",
+      "左竖条引用 8b"
+    ],
+    "读书笔记/知识整理": [
+      "正文 6 + 要点列表 12 + 浅墨绿标签 7b",
+      "提示块 9"
+    ],
+    "教程/清单（弱契合，建议换主题）": [
+      "正文 6 + 要点列表 12 + 提示块 9",
+      "数据卡片 12"
+    ],
+    "访谈/人物特稿": [
+      "正文 6 + 左竖条引用 8b（引语）+ 居中衬线引用 8a（金句）",
+      "极细线旁注 8c"
+    ],
+    "数据复盘": [
+      "正文 6 + 数据卡片组 12",
+      "加粗结论段 11"
+    ]
+  },
+  "sourceHash": "017b4457"
+}

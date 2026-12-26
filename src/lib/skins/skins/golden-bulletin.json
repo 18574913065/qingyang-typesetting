@@ -1,0 +1,81 @@
+{
+  "id": "golden-bulletin",
+  "name": "金色喜报",
+  "accent": "#8f1a10",
+  "surface": "#fdf8ee",
+  "styleName": "横幅金红",
+  "colors": {
+    "主色": "#8f1a10",
+    "辅色": "#c9a227",
+    "浅米背景": "#fdf6e6",
+    "标题色": "#5c0d07",
+    "正文色": "#3f2a22",
+    "次要": "#8a6a3f",
+    "边框": "#e6cd85",
+    "分隔线": "#d8b25e"
+  },
+  "map": {
+    "cover": {
+      "key": "gb-cover",
+      "title": "双线框金红喜报横幅",
+      "html": "<section style='margin:0 0 28px;padding:4px;background-color:#7d150c;border-radius:18px;'><section style='border:1px solid #d8b25e;border-radius:15px;padding:28px 20px 22px;text-align:center;'><p style='margin:0 0 14px;font-size:11px;letter-spacing:4px;color:#e3bd72;'><span leaf=''>{{眉标}}</span></p><p style='margin:0;font-size:36px;line-height:1.2;font-weight:bold;letter-spacing:12px;color:#fdeec8;text-indent:12px;'><span leaf=''>{{主标题}}</span></p><section style='width:56px;height:2px;background-color:#d8b25e;margin:16px auto;'><span leaf=''><br></span></section><p style='margin:0 0 20px;font-size:13px;line-height:1.8;color:#e8cfa0;letter-spacing:1px;'><span leaf=''>{{副标题}}</span></p><p style='margin:0;font-size:10px;letter-spacing:3px;color:#b98f4e;'><span leaf=''>GOOD NEWS · BULLETIN</span></p></section></section>",
+      "params": ["眉标", "主标题", "副标题"],
+      "variants": 1
+    },
+    "intro": {
+      "key": "gb-intro",
+      "title": "米金底编者按",
+      "html": "<section style='margin:0 0 26px;padding:16px 18px;background-color:#fdf6e6;border-left:4px solid #c9a227;border-radius:0 10px 10px 0;'><p style='margin:0 0 8px;font-size:10px;letter-spacing:3px;color:#a9801a;'><span leaf=''>EDITOR NOTE · 编者按</span></p><p style='margin:0;font-size:15px;line-height:1.9;color:{{t.text}};letter-spacing:0.3px;'><span leaf=''>{{内容}}</span></p></section>",
+      "params": ["内容"],
+      "variants": 1
+    },
+    "heading": {
+      "key": "gb-heading",
+      "title": "圆形编号 + 金色短下划线",
+      "html": "<section style='margin:34px 0 18px;'><table style='width:100%;border-collapse:collapse;'><tbody><tr><td style='width:46px;padding:0 12px 0 0;vertical-align:middle;'><span style='display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;background-color:#8f1a10;color:#f2d79a;font-size:15px;font-weight:bold;border-radius:17px;'><span leaf=''>{{编号}}</span></span></td><td style='padding:0;vertical-align:middle;'><p style='margin:0;font-size:19px;font-weight:bold;color:#6f130b;letter-spacing:0.5px;'><span leaf=''>{{标题}}</span></p><section style='width:38px;height:3px;background-color:#c9a227;margin-top:8px;'><span leaf=''><br></span></section></td></tr></tbody></table></section>",
+      "params": ["编号", "标题"],
+      "variants": 1
+    },
+    "toc": null,
+    "quote": {
+      "key": "gb-quote",
+      "title": "大引号金句卡",
+      "html": "<section style='margin:0 0 24px;padding:16px 20px 18px;background-color:#fdf6e6;border-left:4px solid #c9a227;'><p style='margin:0 0 6px;font-size:30px;line-height:1;color:#d8b25e;font-weight:bold;'><span leaf=''>“</span></p><p style='margin:0;font-size:15px;line-height:1.9;color:#6f130b;font-weight:bold;'><span leaf=''>{{金句}}</span></p><p style='margin:10px 0 0;text-align:right;font-size:12px;color:#8a6a3f;'><span leaf=''>{{署名}}</span></p></section>",
+      "params": ["金句", "署名"],
+      "variants": 1
+    },
+    "stats": {
+      "key": "gb-stats",
+      "title": "三列米金数据卡",
+      "html": "<section style='margin:0 0 24px;'><table style='width:100%;border-collapse:separate;border-spacing:6px;table-layout:fixed;'><tbody><tr><td style='padding:16px 6px;text-align:center;background-color:#fdf6e6;border:1px solid #e6cd85;border-radius:10px;'><p style='margin:0 0 4px;font-size:22px;line-height:1.15;font-weight:bold;color:#8f1a10;'><span leaf=''>{{数值1}}</span></p><p style='margin:0;font-size:11px;line-height:1.6;color:#8a6a3f;'><span leaf=''>{{标签1}}</span></p></td><td style='padding:16px 6px;text-align:center;background-color:#fdf6e6;border:1px solid #e6cd85;border-radius:10px;'><p style='margin:0 0 4px;font-size:22px;line-height:1.15;font-weight:bold;color:#8f1a10;'><span leaf=''>{{数值2}}</span></p><p style='margin:0;font-size:11px;line-height:1.6;color:#8a6a3f;'><span leaf=''>{{标签2}}</span></p></td><td style='padding:16px 6px;text-align:center;background-color:#fdf6e6;border:1px solid #e6cd85;border-radius:10px;'><p style='margin:0 0 4px;font-size:22px;line-height:1.15;font-weight:bold;color:#8f1a10;'><span leaf=''>{{数值3}}</span></p><p style='margin:0;font-size:11px;line-height:1.6;color:#8a6a3f;'><span leaf=''>{{标签3}}</span></p></td></tr></tbody></table></section>",
+      "params": ["数值1", "标签1", "数值2", "标签2", "数值3", "标签3"],
+      "variants": 1
+    },
+    "gallery": {
+      "key": "gb-gallery",
+      "title": "金边图片卡",
+      "html": "<section style='margin:0 0 20px;padding:6px;background-color:#ffffff;border:1px solid #e6cd85;border-radius:12px;'><img src='{{图片URL}}' style='display:block;width:100%;height:auto;border-radius:8px;' /></section>",
+      "params": ["图片URL"],
+      "variants": 1
+    },
+    "dialogue": null,
+    "divider": {
+      "key": "gb-divider",
+      "title": "金色菱形三点分割",
+      "html": "<section style='margin:30px 0;text-align:center;'><span style='color:#c9a227;font-size:9px;letter-spacing:8px;'><span leaf=''>◆ ◆ ◆</span></span></section>",
+      "params": [],
+      "variants": 1
+    }
+  },
+  "skeleton": [
+    { "n": 1, "slot": "cover", "note": "1. 封面沿用模板自带的 :::cover 块" },
+    { "n": 2, "slot": "intro", "note": "2. 编者按" },
+    { "n": 3, "slot": "body", "note": "3. 章节" },
+    { "n": 4, "slot": "cta", "note": "4. 结尾" }
+  ],
+  "recipes": {
+    "捷报/表彰": ["cover 横幅 + stats 数据卡 + quote 金句 + gallery 现场图", "divider 菱形三点"],
+    "年度总结": ["cover + intro 编者按 + heading 编号章节 + stats + quote"]
+  },
+  "sourceHash": "golden-bulletin-v1"
+}

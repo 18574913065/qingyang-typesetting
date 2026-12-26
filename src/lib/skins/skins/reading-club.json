@@ -1,0 +1,81 @@
+{
+  "id": "reading-club",
+  "name": "读书会",
+  "accent": "#2f5d46",
+  "surface": "#fdfdfa",
+  "styleName": "极简书卷",
+  "colors": {
+    "主色": "#2f5d46",
+    "辅色": "#8aa08f",
+    "浅绿背景": "#eef4ee",
+    "标题色": "#223a2c",
+    "正文色": "#4a5750",
+    "次要": "#8aa08f",
+    "边框": "#d7e2d8",
+    "分隔线": "#c9d6ca"
+  },
+  "map": {
+    "cover": {
+      "key": "rc-cover",
+      "title": "无横幅文档抬头",
+      "html": "<section style='margin:0 0 30px;padding:0 0 22px;border-bottom:1px solid #d7e2d8;'><p style='margin:0 0 14px;font-size:11px;letter-spacing:3px;color:#8aa08f;'><span leaf=''>{{眉标}}</span></p><p style='margin:0 0 14px;font-size:29px;line-height:1.4;font-weight:bold;color:#223a2c;letter-spacing:1px;'><span leaf=''>{{主标题}}</span></p><p style='margin:0;font-size:14px;line-height:1.9;color:#6d7f70;letter-spacing:0.3px;'><span leaf=''>{{副标题}}</span></p></section>",
+      "params": ["眉标", "主标题", "副标题"],
+      "variants": 1
+    },
+    "intro": {
+      "key": "rc-intro",
+      "title": "左侧绿线批注",
+      "html": "<section style='margin:0 0 26px;padding:2px 0 2px 16px;border-left:2px solid #9fbb9f;'><p style='margin:0 0 6px;font-size:10px;letter-spacing:2px;color:#8aa08f;'><span leaf=''>READING NOTE</span></p><p style='margin:0;font-size:15px;line-height:1.95;color:#4a5750;'><span leaf=''>{{内容}}</span></p></section>",
+      "params": ["内容"],
+      "variants": 1
+    },
+    "heading": {
+      "key": "rc-heading",
+      "title": "绿胶囊编号 + 细下划线",
+      "html": "<section style='margin:32px 0 16px;'><p style='margin:0 0 10px;'><span style='display:inline-block;padding:3px 10px;background-color:#eef4ee;color:#2f5d46;font-size:11px;letter-spacing:1px;border-radius:11px;'><span leaf=''>NO.{{编号}}</span></span></p><p style='margin:0;font-size:19px;font-weight:bold;color:#223a2c;letter-spacing:0.5px;'><span leaf=''>{{标题}}</span></p><section style='height:1px;background-color:#d7e2d8;margin-top:10px;'><span leaf=''><br></span></section></section>",
+      "params": ["编号", "标题"],
+      "variants": 1
+    },
+    "toc": null,
+    "quote": {
+      "key": "rc-quote",
+      "title": "浅绿引号批注",
+      "html": "<section style='margin:0 0 24px;padding:16px 18px;background-color:#f5f9f5;border-left:3px solid #b7cdb8;'><p style='margin:0 0 6px;font-size:16px;line-height:1;color:#9fbb9f;'><span leaf=''>❝</span></p><p style='margin:0;font-size:15px;line-height:1.95;color:#2f5d46;'><span leaf=''>{{金句}}</span></p><p style='margin:10px 0 0;font-size:12px;color:#8aa08f;'><span leaf=''>{{署名}}</span></p></section>",
+      "params": ["金句", "署名"],
+      "variants": 1
+    },
+    "stats": {
+      "key": "rc-stats",
+      "title": "三行清单式",
+      "html": "<section style='margin:0 0 24px;border-top:1px solid #d7e2d8;'><table style='width:100%;border-collapse:collapse;table-layout:fixed;'><tbody><tr><td style='padding:12px 0;border-bottom:1px solid #e8efe8;font-size:13px;color:#7f9784;'><span leaf=''>{{标签1}}</span></td><td style='padding:12px 0;border-bottom:1px solid #e8efe8;text-align:right;font-size:16px;font-weight:bold;color:#2f5d46;'><span leaf=''>{{数值1}}</span></td></tr><tr><td style='padding:12px 0;border-bottom:1px solid #e8efe8;font-size:13px;color:#7f9784;'><span leaf=''>{{标签2}}</span></td><td style='padding:12px 0;border-bottom:1px solid #e8efe8;text-align:right;font-size:16px;font-weight:bold;color:#2f5d46;'><span leaf=''>{{数值2}}</span></td></tr><tr><td style='padding:12px 0;border-bottom:1px solid #e8efe8;font-size:13px;color:#7f9784;'><span leaf=''>{{标签3}}</span></td><td style='padding:12px 0;border-bottom:1px solid #e8efe8;text-align:right;font-size:16px;font-weight:bold;color:#2f5d46;'><span leaf=''>{{数值3}}</span></td></tr></tbody></table></section>",
+      "params": ["标签1", "数值1", "标签2", "数值2", "标签3", "数值3"],
+      "variants": 1
+    },
+    "gallery": {
+      "key": "rc-gallery",
+      "title": "细边书页图",
+      "html": "<section style='margin:0 0 22px;'><img src='{{图片URL}}' style='display:block;width:100%;height:auto;border-radius:3px;border:1px solid #dfe7df;' /></section>",
+      "params": ["图片URL"],
+      "variants": 1
+    },
+    "dialogue": null,
+    "divider": {
+      "key": "rc-divider",
+      "title": "三点留白分割",
+      "html": "<section style='margin:30px 0;text-align:center;'><span style='color:#c2d1c4;font-size:12px;letter-spacing:10px;'><span leaf=''>· · ·</span></span></section>",
+      "params": [],
+      "variants": 1
+    }
+  },
+  "skeleton": [
+    { "n": 1, "slot": "cover", "note": "1. 文档抬头，无横幅" },
+    { "n": 2, "slot": "intro", "note": "2. 左侧绿线批注" },
+    { "n": 3, "slot": "body", "note": "3. 编号章节" },
+    { "n": 4, "slot": "cta", "note": "4. 结尾引用" }
+  ],
+  "recipes": {
+    "共读招募": ["cover 抬头 + intro 批注 + heading 绿胶囊 + stats 清单", "quote 引号批注 + divider 三点"],
+    "读书笔记": ["cover + 多段正文 + quote + gallery 书页图"]
+  },
+  "sourceHash": "reading-club-v1"
+}

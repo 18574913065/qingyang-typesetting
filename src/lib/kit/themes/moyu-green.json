@@ -1,0 +1,248 @@
+{
+  "id": "moyu-green",
+  "name": "摸鱼绿",
+  "accent": "#059669",
+  "colors": {
+    "主色调": "#059669",
+    "辅色": "#10B981",
+    "浅绿装饰": "#34D399",
+    "浅绿边框": "#BBF7D0",
+    "浅绿背景": "#ECFDF5",
+    "黄色高亮": "#FDE68A",
+    "黄色背景（警告）": "#FFFBEB",
+    "黄色文字（警告）": "#92400E",
+    "红色下划线": "#FECACA",
+    "标题色": "#111827",
+    "正文色": "#374151",
+    "次要文字": "#4B5563",
+    "注释/标签": "#6B7280",
+    "辅助文字": "#9CA3AF",
+    "分隔线": "#D1D5DB",
+    "浅边框": "#E5E7EB",
+    "浅灰背景": "#F3F4F6",
+    "极浅灰": "#F9FAFB"
+  },
+  "colorTokens": {
+    "accent": "#059669",
+    "accentSoft": "#ECFDF5",
+    "text": "#111827",
+    "textMuted": "#4B5563",
+    "border": "#D1D5DB"
+  },
+  "map": {
+    "cover": {
+      "key": "2",
+      "title": "## 组件 2 封面 cover-breaking（杂志快讯封面）",
+      "html": "<section style=\"margin:0 0 32px;background:#fff;border:1.5px solid rgba(5,150,105,0.15);border-radius:20px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,0.06);width:100%;\">\n  <section style=\"padding:32px 28px 28px;\">\n    <section style=\"display:flex;align-items:center;gap:8px;margin-bottom:28px;\">\n      <span style=\"width:6px;height:6px;background:{{t.accent}};border-radius:50%;\"><span leaf=\"\"><br></span></span>\n      <span style=\"font-size:11px;font-weight:700;letter-spacing:3px;color:{{t.accent}};\"><span leaf=\"\">{{顶部标签}}</span></span>\n      <section style=\"flex:1;height:1px;overflow:hidden;background:linear-gradient(to right,rgba(5,150,105,0.12),transparent);\"><span leaf=\"\"><br></span></section>\n      <span style=\"font-size:10px;color:{{t.border}};font-weight:600;\"><span leaf=\"\">{{日期}}</span></span>\n    </section>\n    <section style=\"display:flex;align-items:center;gap:20px;\">\n      <section style=\"flex:1;min-width:0;\">\n        <p style=\"font-size:15px;color:{{t.border}};margin:0 0 6px;text-decoration:line-through;letter-spacing:0.5px;\">\n          <span leaf=\"\">{{划线旧认知}}</span>\n        </p>\n        <p style=\"font-size:24px;font-weight:900;color:{{t.text}};margin:0;line-height:1.05;letter-spacing:-2px;\">\n          <span leaf=\"\">{{主标题行1}}</span>\n          <span style=\"color:{{t.accent}};\"><span leaf=\"\">{{绿色高亮词}}</span></span>\n        </p>\n        <p style=\"font-size:24px;font-weight:900;color:{{t.accent}};margin:0 0 16px;line-height:1.05;letter-spacing:-2px;\">\n          <span leaf=\"\">{{主标题行2}}</span>\n        </p>\n        <section style=\"width:48px;height:3px;background:linear-gradient(to right,{{t.accent}},#34D399);border-radius:2px;margin-bottom:12px;\">\n          <span leaf=\"\"><br></span>\n        </section>\n        <p style=\"font-size:13px;color:{{t.textMuted}};margin:0;line-height:1.7;letter-spacing:0.5px;\">\n          <span leaf=\"\">{{副标题关键词}}</span>\n        </p>\n      </section>\n      <section style=\"flex-shrink:0;width:110px;height:110px;border-radius:16px;overflow:hidden;border:1px solid rgba(5,150,105,0.1);box-shadow:0 4px 12px rgba(0,0,0,0.06);\">\n        <!-- 封面右侧图片，保留原图代码 -->\n      </section>\n    </section>\n  </section>\n  <section style=\"background:{{t.accent}};padding:12px 28px;display:flex;align-items:center;justify-content:space-between;\">\n    <p style=\"font-size:12px;color:rgba(255,255,255,0.9);margin:0;font-weight:600;letter-spacing:0.5px;\">\n      <span leaf=\"\">{{底部左侧文字}}</span>\n    </p>\n    <section style=\"display:flex;gap:4px;\">\n      <span style=\"background:rgba(255,255,255,0.2);padding:1px 6px;border-radius:3px;font-size:8px;color:#fff;font-weight:600;\"><span leaf=\"\">{{标签1}}</span></span>\n      <span style=\"background:rgba(255,255,255,0.2);padding:1px 6px;border-radius:3px;font-size:8px;color:#fff;font-weight:600;\"><span leaf=\"\">{{标签2}}</span></span>\n    </section>\n  </section>\n</section>",
+      "params": [
+        "顶部标签",
+        "日期",
+        "划线旧认知",
+        "主标题行1",
+        "绿色高亮词",
+        "主标题行2",
+        "副标题关键词",
+        "底部左侧文字",
+        "标签1",
+        "标签2"
+      ],
+      "variants": 2
+    },
+    "intro": {
+      "key": "9b",
+      "title": "### 9b. oneliner-card（一句话亮点卡片）",
+      "html": "<section style=\"background:#FFF;border:1px dashed #BBF7D0;border-radius:8px;padding:14px 16px;margin-bottom:24px;text-align:center;\">\n  <p style=\"margin:0;line-height:1.6;\">\n    <span style=\"font-size:15px;color:{{t.accent}};font-weight:bold;border-bottom:3px solid #FDE68A;padding-bottom:2px;\"><span leaf=\"\">{{亮点内容}}</span></span>\n  </p>\n</section>",
+      "params": [
+        "亮点内容"
+      ],
+      "variants": 3
+    },
+    "heading": {
+      "key": "4",
+      "title": "## 组件 4 章节标题 chapter-title",
+      "html": "<section style=\"margin-top:48px;margin-bottom:32px;padding:0 20px;\">\n  <section style=\"display:flex;align-items:center;gap:16px;margin-bottom:24px;\">\n    <section style=\"text-align:center;flex-shrink:0;\">\n      <p style=\"margin:0;font-size:28px;font-weight:900;color:{{t.accent}};line-height:1;letter-spacing:-2px;\">\n        <span leaf=\"\">{{01}}</span>\n      </p>\n      <p style=\"margin:0;font-size:8px;font-weight:700;color:{{t.border}};letter-spacing:2px;\">\n        <span leaf=\"\">PART</span>\n      </p>\n    </section>\n    <span style=\"width:1px;height:36px;background:#E5E7EB;flex-shrink:0;\"><span leaf=\"\"><br></span></span>\n    <section>\n      <p style=\"margin:0 0 1px;font-size:17px;font-weight:900;color:{{t.text}};letter-spacing:0.3px;\">\n        <span leaf=\"\">{{中文标题}}</span>\n      </p>\n      <p style=\"margin:0;font-size:11px;font-weight:600;color:{{t.textMuted}};letter-spacing:1.5px;\">\n        <span leaf=\"\">{{ENGLISH · 英文副标题}}</span>\n      </p>\n    </section>\n  </section>\n\n  <!-- 本章节正文内容放在这里 -->\n\n</section>",
+      "params": [
+        "01",
+        "中文标题",
+        "ENGLISH · 英文副标题"
+      ],
+      "variants": 1
+    },
+    "toc": {
+      "key": "3",
+      "title": "## 组件 3 目录 toc-scroll（横向滚动目录）",
+      "html": "<section style=\"margin:0 20px 32px;\">\n  <section style=\"display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;\">\n    <p style=\"font-size:10px;color:{{t.textMuted}};margin:0;text-transform:uppercase;letter-spacing:2px;font-weight:600;\">\n      <span leaf=\"\">📦 {{N}} Parts + Conclusion</span>\n    </p>\n    <p style=\"font-size:10px;color:{{t.textMuted}};margin:0;\">\n      <span leaf=\"\">👉 滑动</span>\n    </p>\n  </section>\n  <section style=\"overflow-x:scroll;-webkit-overflow-scrolling:touch;white-space:nowrap;padding-bottom:8px;\">\n    <!-- 第一个（当前高亮，绿色背景） -->\n    <section style=\"display:inline-block;white-space:normal;vertical-align:top;width:110px;background:{{t.accent}};border-radius:12px;padding:12px;margin-right:8px;\">\n      <p style=\"font-size:9px;font-weight:700;color:rgba(255,255,255,0.7);letter-spacing:1px;margin:0 0 5px;\">\n        <span leaf=\"\">PART 01</span>\n      </p>\n      <p style=\"font-size:13px;font-weight:800;color:#fff;margin:0 0 3px;\">\n        <span leaf=\"\">{{章节名}}</span>\n      </p>\n      <p style=\"font-size:10px;color:rgba(255,255,255,0.7);margin:0;\">\n        <span leaf=\"\">{{副标题}}</span>\n      </p>\n    </section>\n    <!-- 后续章节（白色背景），按需重复 -->\n    <section style=\"display:inline-block;white-space:normal;vertical-align:top;width:110px;background:#fff;border:1px solid #E5E7EB;border-radius:12px;padding:12px;margin-right:8px;box-shadow:0 2px 6px rgba(0,0,0,0.04);\">\n      <p style=\"font-size:9px;font-weight:700;color:{{t.textMuted}};letter-spacing:1px;margin:0 0 5px;\">\n        <span leaf=\"\">PART 02</span>\n      </p>\n      <p style=\"font-size:13px;font-weight:800;color:{{t.text}};margin:0 0 3px;\">\n        <span leaf=\"\">{{章节名}}</span>\n      </p>\n      <p style=\"font-size:10px;color:{{t.textMuted}};margin:0;\">\n        <span leaf=\"\">{{副标题}}</span>\n      </p>\n    </section>\n    <!-- 最后一个（写在最后） -->\n    <section style=\"display:inline-block;white-space:normal;vertical-align:top;width:110px;background:#fff;border:1px solid #E5E7EB;border-radius:12px;padding:12px;box-shadow:0 2px 6px rgba(0,0,0,0.04);\">\n      <p style=\"font-size:9px;font-weight:700;color:{{t.textMuted}};letter-spacing:1px;margin:0 0 5px;\">\n        <span leaf=\"\">PART ///</span>\n      </p>\n      <p style=\"font-size:13px;font-weight:800;color:{{t.text}};margin:0 0 3px;\">\n        <span leaf=\"\">写在最后</span>\n      </p>\n      <p style=\"font-size:10px;color:{{t.textMuted}};margin:0;\">\n        <span leaf=\"\">{{副标题}}</span>\n      </p>\n    </section>\n  </section>\n</section>",
+      "params": [
+        "N",
+        "章节名",
+        "副标题"
+      ],
+      "variants": 1
+    },
+    "quote": {
+      "key": "9a",
+      "title": "### 9a. quote-box（灰色虚线引用框）",
+      "html": "<section style=\"background:#F9FAFB;border:1px dashed {{t.border}};border-radius:8px;padding:12px 16px;margin-bottom:24px;text-align:justify;\">\n  <p style=\"font-size:13px;color:{{t.text}};margin:0;line-height:1.6;\">\n    {{引用内容，可嵌入绿色加粗等内联样式}}\n  </p>\n</section>",
+      "params": [
+        "引用内容，可嵌入绿色加粗等内联样式"
+      ],
+      "variants": 1
+    },
+    "stats": {
+      "key": "11c",
+      "title": "### 11c. three-col-cards（三列对比卡片）",
+      "html": "<section style=\"background:#F9FAFB;padding:16px;border-radius:12px;border:1px solid {{t.accentSoft}};margin-bottom:28px;\">\n  <section style=\"display:flex;align-items:stretch;justify-content:center;gap:6px;\">\n    <section style=\"flex:1;text-align:center;padding:10px 8px;background:{{t.accent}};border-radius:8px;\">\n      <p style=\"font-size:13px;font-weight:800;color:#fff;margin:0 0 3px;\">\n        <span leaf=\"\">{{卡片1标题}}</span>\n      </p>\n      <p style=\"font-size:10px;color:rgba(255,255,255,0.8);margin:0;line-height:1.5;\">\n        <span leaf=\"\">{{卡片1描述}}</span>\n      </p>\n    </section>\n    <section style=\"flex:1;text-align:center;padding:10px 8px;background:#fff;border:1px solid #E5E7EB;border-radius:8px;\">\n      <p style=\"font-size:13px;font-weight:800;color:{{t.text}};margin:0 0 3px;\">\n        <span leaf=\"\">{{卡片2标题}}</span>\n      </p>\n      <p style=\"font-size:10px;color:{{t.textMuted}};margin:0;line-height:1.5;\">\n        <span leaf=\"\">{{卡片2描述}}</span>\n      </p>\n    </section>\n    <section style=\"flex:1;text-align:center;padding:10px 8px;background:#fff;border:1px solid #E5E7EB;border-radius:8px;\">\n      <p style=\"font-size:13px;font-weight:800;color:{{t.text}};margin:0 0 3px;\">\n        <span leaf=\"\">{{卡片3标题}}</span>\n      </p>\n      <p style=\"font-size:10px;color:{{t.textMuted}};margin:0;line-height:1.5;\">\n        <span leaf=\"\">{{卡片3描述}}</span>\n      </p>\n    </section>\n  </section>\n</section>",
+      "params": [
+        "卡片1标题",
+        "卡片1描述",
+        "卡片2标题",
+        "卡片2描述",
+        "卡片3标题",
+        "卡片3描述"
+      ],
+      "variants": 1
+    },
+    "gallery": {
+      "key": "12a",
+      "title": "### 12a. image（图片容器）",
+      "html": "<section style=\"text-align:center;margin-bottom:24px;border-radius:12px;overflow:hidden;\">\n  <!-- 保留原始图片代码不修改 -->\n</section>",
+      "params": [],
+      "variants": 1
+    },
+    "dialogue": null,
+    "divider": {
+      "key": "9d",
+      "title": "### 9d. center-divider（居中金句分隔）",
+      "html": "<p style=\"font-size:14px;margin-bottom:20px;text-align:center;color:{{t.accent}};font-weight:700;letter-spacing:1px;border-top:1px solid {{t.accentSoft}};border-bottom:1px solid {{t.accentSoft}};padding:12px 0;\">\n  <span leaf=\"\">{{居中金句}}</span>\n</p>",
+      "params": [
+        "居中金句"
+      ],
+      "variants": 1
+    },
+    "note": {
+      "key": "10a",
+      "title": "### 10a. warn-tip（踩坑提示）",
+      "html": "<section style=\"padding:6px 0 4px;margin-bottom:16px;\">\n  <p style=\"margin-bottom:6px;font-size:12px;font-weight:700;color:{{t.textMuted}};letter-spacing:1px;\">\n    <span style=\"color:rgb(255,76,0);\"><span leaf=\"\">！踩坑提示 🕳</span></span>\n  </p>\n  <p style=\"font-size:13px;color:{{t.text}};margin:0;line-height:1.7;\">\n    <span style=\"color:rgb(136,136,136);font-weight:bold;\"><span leaf=\"\">{{提示内容}}</span></span>\n  </p>\n</section>",
+      "params": [
+        "提示内容"
+      ],
+      "variants": 1
+    },
+    "list": {
+      "key": "11a",
+      "title": "### 11a. pill-list（绿色胶囊列表）",
+      "html": "<section style=\"margin-bottom:14px;\">\n  <p style=\"margin:0 0 6px;\">\n    <span style=\"display:inline-block;font-size:13px;font-weight:700;color:{{t.accent}};background:rgba(5,150,105,0.08);padding:3px 10px;border-radius:999px;\"><span style=\"display:inline-block;width:6px;height:6px;background:{{t.accent}};border-radius:50%;margin-right:5px;vertical-align:middle;\"><span leaf=\"\"><br></span></span><span leaf=\"\">{{列表项文字}}</span></span>\n  </p>\n</section>",
+      "params": [
+        "列表项文字"
+      ],
+      "variants": 2
+    }
+  },
+  "variants": {
+    "note.tip": {
+      "key": "10d",
+      "title": "### 10d. green-info（绿色信息框）",
+      "html": "<section style=\"background:#F0FDF4;padding:12px 16px;border-radius:8px;border:1px solid #BBF7D0;margin-bottom:20px;\">\n  <p style=\"font-size:13px;color:{{t.text}};margin:0;line-height:1.7;text-align:justify;\">\n    {{信息内容}}\n  </p>\n</section>",
+      "params": [
+        "信息内容"
+      ],
+      "variants": 1
+    },
+    "quote.oneliner": {
+      "key": "9b",
+      "title": "### 9b. oneliner-card（一句话亮点卡片）",
+      "html": "<section style=\"background:#FFF;border:1px dashed #BBF7D0;border-radius:8px;padding:14px 16px;margin-bottom:24px;text-align:center;\">\n  <p style=\"margin:0;line-height:1.6;\">\n    <span style=\"font-size:15px;color:{{t.accent}};font-weight:bold;border-bottom:3px solid #FDE68A;padding-bottom:2px;\"><span leaf=\"\">{{亮点内容}}</span></span>\n  </p>\n</section>",
+      "params": [
+        "亮点内容"
+      ],
+      "variants": 3
+    },
+    "quote.center": {
+      "key": "9d",
+      "title": "### 9d. center-divider（居中金句分隔）",
+      "html": "<p style=\"font-size:14px;margin-bottom:20px;text-align:center;color:{{t.accent}};font-weight:700;letter-spacing:1px;border-top:1px solid {{t.accentSoft}};border-bottom:1px solid {{t.accentSoft}};padding:12px 0;\">\n  <span leaf=\"\">{{居中金句}}</span>\n</p>",
+      "params": [
+        "居中金句"
+      ],
+      "variants": 1
+    }
+  },
+  "skeleton": [
+    {
+      "n": 1,
+      "slot": "cover",
+      "note": "1. 封面（组件2 cover-breaking，有图/无图二选一）"
+    },
+    {
+      "n": 2,
+      "slot": "toc",
+      "note": "2. 目录（组件3 toc-scroll，2+ 章节时生成，紧跟封面之下）"
+    },
+    {
+      "n": 3,
+      "slot": "intro",
+      "note": "3. 开头引言（组件9b oneliner-card，文章有开头金句时）"
+    },
+    {
+      "n": 4,
+      "slot": "body",
+      "note": "4. 前言正文（开场白，组件5 段落 × N，放 0 20px 边距的 section 内）"
+    },
+    {
+      "n": 5,
+      "slot": "body",
+      "note": "5. 第一章（组件4 chapter-title，margin-top:16px）"
+    },
+    {
+      "n": 6,
+      "slot": "body",
+      "note": "6. 第二章…第N章（组件4，margin-top:48px）"
+    },
+    {
+      "n": 7,
+      "slot": "body",
+      "note": "7. 结语章（组件4 变体：编号 ///，PART 改 LAST，章名\"写在最后\"）"
+    },
+    {
+      "n": 8,
+      "slot": "cta",
+      "note": "8. 互动三连（组件13a footer-cta，前面放固定签名段落）"
+    },
+    {
+      "n": 9,
+      "slot": "body",
+      "note": "9. 品牌尾图（组件13b，有素材才加）"
+    }
+  ],
+  "recipes": {
+    "教程/操作指南": [
+      "step-label 7a + cmd/prompt 8a/8b + 代码块（通用库1a）",
+      "warn-tip 10a、green-tip 10b、flow-cards 11b"
+    ],
+    "盘点/工具清单": [
+      "skill/tool-label 7c + tool-card 11e + pill-list 11a",
+      "table 11f、oneliner-card 9b"
+    ],
+    "观点/深度分析": [
+      "paragraph 5 + quote-box 9a + oneliner-card 9b",
+      "center-divider 9d、subtitle-highlight 9c"
+    ],
+    "访谈/人物特稿": [
+      "paragraph 5 + quote-box 9a（引语）+ timeline 11d（经历脉络）",
+      "oneliner-card 9b、center-divider 9d"
+    ],
+    "数据复盘/报告": [
+      "three-col-cards 11c + table 11f + ordered-list 11g",
+      "green-info 10d、黄色纯色高亮 6c"
+    ],
+    "生活/情感随笔": [
+      "paragraph 5 + oneliner-card 9b + center-divider 9d",
+      "quote-box 9a（少量）"
+    ],
+    "案例实战": [
+      "case-label 7b / timeline 11d + step-label 7a",
+      "prompt-block 8a、yellow-warning 10c"
+    ]
+  },
+  "sourceHash": "c049a510"
+}

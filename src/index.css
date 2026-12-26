@@ -1,0 +1,212 @@
+@import 'tailwindcss';
+
+:root {
+  --app-bg: #f4f6fb;
+  --app-panel: #ffffff;
+  --app-border: #e5e8f0;
+  --app-text: #1c2333;
+  --app-muted: #6b7488;
+  --app-accent: #3b6cf0;
+  --app-accent-soft: #eaf0ff;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--app-bg);
+  color: var(--app-text);
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC',
+    'Hiragino Sans GB', 'Microsoft YaHei', 'Helvetica Neue', Helvetica, Arial,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.app-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #c9cfdd transparent;
+}
+
+.app-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.app-scroll::-webkit-scrollbar-thumb {
+  background: #c9cfdd;
+  border-radius: 999px;
+}
+
+.app-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.preview-canvas :where(h1, h2, h3, h4, p, ul, ol, blockquote, pre, table) {
+  max-width: 100%;
+}
+
+.preview-canvas img {
+  height: auto;
+}
+
+/*
+ * 预览点选。
+ *
+ * 只在开启锚点的预览里生效（复制、导出的 HTML 里没有这些属性，也没有这些类名），
+ * 所以不会污染粘贴到公众号的结果。
+ */
+.preview-canvas.is-pickable [data-wx-seg] {
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.preview-canvas.is-pickable [data-wx-seg]:hover {
+  position: relative;
+  outline: 1px dashed rgba(59, 108, 240, 0.42);
+  outline-offset: 4px;
+}
+
+.preview-canvas.is-pickable [data-wx-seg]:not(.is-picked):hover::after {
+  content: '点击修改';
+  position: absolute;
+  top: -10px;
+  right: 0;
+  z-index: 10;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: var(--app-accent);
+  color: #fff;
+  font-size: 10px;
+  line-height: 16px;
+  font-weight: 500;
+  pointer-events: none;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.14);
+}
+
+.preview-canvas.is-pickable [data-wx-seg].is-picked {
+  outline: 2px solid var(--app-accent);
+  outline-offset: 4px;
+}
+
+/*
+ * 图片占位块：整块可点，点一下弹选图浮层。
+ * 这些属性只出现在预览的 HTML 里，复制和导出都不带。
+ */
+.preview-canvas.is-pickable [data-wx-slot] {
+  cursor: pointer;
+}
+
+.preview-canvas.is-pickable [data-wx-slot]:hover {
+  outline: 2px dashed var(--app-accent);
+  outline-offset: 3px;
+}
+
+@keyframes drawer-in {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes overlay-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.drawer-in {
+  animation: drawer-in 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.overlay-in {
+  animation: overlay-in 0.2s ease both;
+}
+
+.fade-up {
+  animation: fade-up 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.reveal-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fade-up {
+    animation: none;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* 落地页品牌色：墨绿/青碧（覆盖全局蓝色主色，仅作用于落地页） */
+.landing {
+  --app-accent: #0f766e;
+  --app-accent-soft: #e3f2ef;
+}
+
+/* ===== 手机壳预览（PC 手机模式） ===== */
+.phone-frame {
+  border-radius: 16px;
+  box-shadow: 0 6px 28px rgba(15, 23, 42, 0.1);
+}
+
+@media (min-width: 768px) {
+  .phone-frame {
+    border-radius: 44px;
+    box-shadow:
+      0 0 0 7px #0d0d12,
+      0 0 0 8px #4b4b54,
+      0 0 0 8.5px #23232a,
+      0 26px 52px -20px rgba(15, 23, 42, 0.45);
+  }
+}
+
+.phone-island {
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  z-index: 20;
+  width: 88px;
+  height: 26px;
+  border-radius: 13px;
+  background: #000;
+  transform: translateX(-50%);
+}

@@ -1,0 +1,81 @@
+{
+  "id": "blue-hire",
+  "name": "蓝色招聘",
+  "accent": "#1b3a6b",
+  "surface": "#ffffff",
+  "styleName": "深蓝块面",
+  "colors": {
+    "主色": "#1b3a6b",
+    "辅色": "#2f7bd6",
+    "浅蓝背景": "#eef3fa",
+    "标题色": "#12294c",
+    "正文色": "#2b3445",
+    "次要": "#5d7290",
+    "边框": "#d6e2f2",
+    "分隔线": "#c7d6ea"
+  },
+  "map": {
+    "cover": {
+      "key": "bh-cover",
+      "title": "整块深蓝圆角封面",
+      "html": "<section style='margin:0 0 28px;padding:28px 22px 24px;background-color:#1b3a6b;border-radius:14px;'><p style='margin:0 0 14px;font-size:11px;letter-spacing:3px;color:#8fadd6;'><span leaf=''>{{眉标}}</span></p><p style='margin:0 0 16px;font-size:28px;line-height:1.4;font-weight:bold;color:#ffffff;letter-spacing:1px;'><span leaf=''>{{主标题}}</span></p><section style='width:44px;height:3px;background-color:#2f7bd6;margin:0 0 16px;'><span leaf=''><br></span></section><p style='margin:0;font-size:13px;line-height:1.85;color:#c3d3ea;'><span leaf=''>{{副标题}}</span></p></section>",
+      "params": ["眉标", "主标题", "副标题"],
+      "variants": 1
+    },
+    "intro": {
+      "key": "bh-intro",
+      "title": "浅蓝底蓝左条",
+      "html": "<section style='margin:0 0 24px;padding:16px 18px;background-color:#eef3fa;border-left:4px solid #1b3a6b;'><p style='margin:0 0 8px;font-size:10px;letter-spacing:2px;color:#2f7bd6;'><span leaf=''>BRIEF · 说明</span></p><p style='margin:0;font-size:15px;line-height:1.9;color:#2b3445;'><span leaf=''>{{内容}}</span></p></section>",
+      "params": ["内容"],
+      "variants": 1
+    },
+    "heading": {
+      "key": "bh-heading",
+      "title": "蓝色方块编号 + 粗标题",
+      "html": "<section style='margin:32px 0 16px;'><table style='width:100%;border-collapse:collapse;'><tbody><tr><td style='width:44px;padding:0 12px 0 0;vertical-align:middle;'><span style='display:inline-block;width:32px;height:32px;line-height:32px;text-align:center;background-color:#1b3a6b;color:#ffffff;font-size:14px;font-weight:bold;'><span leaf=''>{{编号}}</span></span></td><td style='padding:0;vertical-align:middle;'><p style='margin:0;font-size:18px;font-weight:bold;color:#12294c;letter-spacing:0.3px;'><span leaf=''>{{标题}}</span></p></td></tr></tbody></table><section style='height:1px;background-color:#d6e2f2;margin-top:12px;'><span leaf=''><br></span></section></section>",
+      "params": ["编号", "标题"],
+      "variants": 1
+    },
+    "toc": null,
+    "quote": {
+      "key": "bh-quote",
+      "title": "蓝线要点卡",
+      "html": "<section style='margin:0 0 24px;padding:16px 18px;background-color:#f7faff;border-left:3px solid #2f7bd6;'><p style='margin:0 0 8px;font-size:15px;line-height:1.9;color:#12294c;font-weight:bold;'><span leaf=''>{{金句}}</span></p><p style='margin:0;font-size:12px;color:#5d7290;'><span leaf=''>{{署名}}</span></p></section>",
+      "params": ["金句", "署名"],
+      "variants": 1
+    },
+    "stats": {
+      "key": "bh-stats",
+      "title": "浅蓝三列数据",
+      "html": "<section style='margin:0 0 24px;'><table style='width:100%;border-collapse:separate;border-spacing:8px;table-layout:fixed;'><tbody><tr><td style='padding:16px 6px;background-color:#eef3fa;text-align:center;'><p style='margin:0 0 4px;font-size:21px;line-height:1.15;font-weight:bold;color:#1b3a6b;'><span leaf=''>{{数值1}}</span></p><p style='margin:0;font-size:11px;line-height:1.6;color:#5d7290;'><span leaf=''>{{标签1}}</span></p></td><td style='padding:16px 6px;background-color:#eef3fa;text-align:center;'><p style='margin:0 0 4px;font-size:21px;line-height:1.15;font-weight:bold;color:#1b3a6b;'><span leaf=''>{{数值2}}</span></p><p style='margin:0;font-size:11px;line-height:1.6;color:#5d7290;'><span leaf=''>{{标签2}}</span></p></td><td style='padding:16px 6px;background-color:#eef3fa;text-align:center;'><p style='margin:0 0 4px;font-size:21px;line-height:1.15;font-weight:bold;color:#1b3a6b;'><span leaf=''>{{数值3}}</span></p><p style='margin:0;font-size:11px;line-height:1.6;color:#5d7290;'><span leaf=''>{{标签3}}</span></p></td></tr></tbody></table></section>",
+      "params": ["数值1", "标签1", "数值2", "标签2", "数值3", "标签3"],
+      "variants": 1
+    },
+    "gallery": {
+      "key": "bh-gallery",
+      "title": "蓝细边图",
+      "html": "<section style='margin:0 0 20px;padding:5px;background-color:#ffffff;border:1px solid #d6e2f2;'><img src='{{图片URL}}' style='display:block;width:100%;height:auto;' /></section>",
+      "params": ["图片URL"],
+      "variants": 1
+    },
+    "dialogue": null,
+    "divider": {
+      "key": "bh-divider",
+      "title": "蓝色细点分割",
+      "html": "<section style='margin:30px 0;text-align:center;'><span style='color:#c7d6ea;font-size:10px;letter-spacing:8px;'><span leaf=''>● ● ●</span></span></section>",
+      "params": [],
+      "variants": 1
+    }
+  },
+  "skeleton": [
+    { "n": 1, "slot": "cover", "note": "1. 深蓝整块封面" },
+    { "n": 2, "slot": "intro", "note": "2. 浅蓝说明块" },
+    { "n": 3, "slot": "body", "note": "3. 蓝方块编号章节" },
+    { "n": 4, "slot": "cta", "note": "4. 蓝线要点" }
+  ],
+  "recipes": {
+    "人才招募": ["cover 深蓝 + intro 说明 + heading 蓝方块 + stats 数据", "quote 要点 + divider 圆点"],
+    "岗位清单": ["cover + 逐岗位 heading + 列表 + 投递说明"]
+  },
+  "sourceHash": "blue-hire-v1"
+}

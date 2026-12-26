@@ -1,0 +1,81 @@
+{
+  "id": "ink-chinese",
+  "name": "古风新中式",
+  "accent": "#a33a2a",
+  "surface": "#faf6ec",
+  "styleName": "纸墨朱印",
+  "colors": {
+    "主色": "#a33a2a",
+    "辅色": "#8b6f47",
+    "浅米背景": "#f4ecdb",
+    "标题色": "#2b2b2b",
+    "正文色": "#3a352c",
+    "次要": "#7a6a52",
+    "边框": "#ddd0b6",
+    "分隔线": "#c8b48c"
+  },
+  "map": {
+    "cover": {
+      "key": "ic-cover",
+      "title": "米纸双线 + 朱印",
+      "html": "<section style='margin:0 0 30px;padding:26px 18px 22px;background-color:#f7f1e3;border-top:1px solid #c8b48c;border-bottom:1px solid #c8b48c;text-align:center;'><p style='margin:0 0 16px;font-size:11px;letter-spacing:6px;color:#8b6f47;font-family:serif;'><span leaf=''>{{眉标}}</span></p><p style='margin:0 0 16px;font-size:28px;line-height:1.45;font-weight:bold;color:#2b2b2b;letter-spacing:8px;text-indent:8px;font-family:serif;'><span leaf=''>{{主标题}}</span></p><p style='margin:0 0 16px;font-size:12px;color:#a33a2a;letter-spacing:2px;'><span leaf=''>—— ﹒ ——</span></p><p style='margin:0 0 18px;font-size:13px;line-height:1.9;color:#6b5c46;letter-spacing:1px;font-family:serif;'><span leaf=''>{{副标题}}</span></p><p style='margin:0;'><span style='display:inline-block;width:22px;height:22px;line-height:22px;text-align:center;background-color:#a33a2a;color:#fdf8ee;font-size:12px;font-family:serif;'><span leaf=''>印</span></span></p></section>",
+      "params": ["眉标", "主标题", "副标题"],
+      "variants": 1
+    },
+    "intro": {
+      "key": "ic-intro",
+      "title": "序字旁注",
+      "html": "<section style='margin:0 0 26px;padding:16px 18px;background-color:#f4ecdb;border:1px solid #e0d3b8;'><table style='width:100%;border-collapse:collapse;'><tbody><tr><td style='width:28px;padding:0 12px 0 0;vertical-align:top;'><p style='margin:0;font-size:18px;line-height:1.2;color:#a33a2a;font-family:serif;'><span leaf=''>序</span></p></td><td style='padding:0;vertical-align:top;'><p style='margin:0;font-size:15px;line-height:1.95;color:#3a352c;letter-spacing:0.5px;font-family:serif;'><span leaf=''>{{内容}}</span></p></td></tr></tbody></table></section>",
+      "params": ["内容"],
+      "variants": 1
+    },
+    "heading": {
+      "key": "ic-heading",
+      "title": "朱红篆印编号 + 居中标题",
+      "html": "<section style='margin:34px 0 18px;text-align:center;'><p style='margin:0 0 10px;'><span style='display:inline-block;width:26px;height:26px;line-height:26px;text-align:center;background-color:#a33a2a;color:#fdf8ee;font-size:13px;font-family:serif;'><span leaf=''>{{编号}}</span></span></p><p style='margin:0 0 10px;font-size:19px;font-weight:bold;color:#2b2b2b;letter-spacing:4px;text-indent:4px;font-family:serif;'><span leaf=''>{{标题}}</span></p><p style='margin:0;font-size:10px;color:#c8b48c;letter-spacing:3px;'><span leaf=''>◆ ——— ◆</span></p></section>",
+      "params": ["编号", "标题"],
+      "variants": 1
+    },
+    "toc": null,
+    "quote": {
+      "key": "ic-quote",
+      "title": "上下细线的居中诗句",
+      "html": "<section style='margin:28px 0;padding:20px 10px;text-align:center;border-top:1px solid #ddd0b6;border-bottom:1px solid #ddd0b6;'><p style='margin:0 0 12px;font-size:16px;line-height:2;color:#2b2b2b;letter-spacing:3px;text-indent:3px;font-family:serif;'><span leaf=''>{{金句}}</span></p><p style='margin:0;font-size:12px;color:#8b6f47;letter-spacing:1px;font-family:serif;'><span leaf=''>{{署名}}</span></p></section>",
+      "params": ["金句", "署名"],
+      "variants": 1
+    },
+    "stats": {
+      "key": "ic-stats",
+      "title": "米纸三格",
+      "html": "<section style='margin:0 0 24px;'><table style='width:100%;border-collapse:separate;border-spacing:8px;table-layout:fixed;'><tbody><tr><td style='padding:15px 6px;text-align:center;background-color:#f7f1e3;border:1px solid #e0d3b8;'><p style='margin:0 0 5px;font-size:20px;line-height:1.2;font-weight:bold;color:#a33a2a;font-family:serif;'><span leaf=''>{{数值1}}</span></p><p style='margin:0;font-size:11px;line-height:1.7;color:#7a6a52;letter-spacing:1px;font-family:serif;'><span leaf=''>{{标签1}}</span></p></td><td style='padding:15px 6px;text-align:center;background-color:#f7f1e3;border:1px solid #e0d3b8;'><p style='margin:0 0 5px;font-size:20px;line-height:1.2;font-weight:bold;color:#a33a2a;font-family:serif;'><span leaf=''>{{数值2}}</span></p><p style='margin:0;font-size:11px;line-height:1.7;color:#7a6a52;letter-spacing:1px;font-family:serif;'><span leaf=''>{{标签2}}</span></p></td><td style='padding:15px 6px;text-align:center;background-color:#f7f1e3;border:1px solid #e0d3b8;'><p style='margin:0 0 5px;font-size:20px;line-height:1.2;font-weight:bold;color:#a33a2a;font-family:serif;'><span leaf=''>{{数值3}}</span></p><p style='margin:0;font-size:11px;line-height:1.7;color:#7a6a52;letter-spacing:1px;font-family:serif;'><span leaf=''>{{标签3}}</span></p></td></tr></tbody></table></section>",
+      "params": ["数值1", "标签1", "数值2", "标签2", "数值3", "标签3"],
+      "variants": 1
+    },
+    "gallery": {
+      "key": "ic-gallery",
+      "title": "米纸细框图",
+      "html": "<section style='margin:0 0 22px;padding:7px;background-color:#f7f1e3;border:1px solid #ddd0b6;'><img src='{{图片URL}}' style='display:block;width:100%;height:auto;' /></section>",
+      "params": ["图片URL"],
+      "variants": 1
+    },
+    "dialogue": null,
+    "divider": {
+      "key": "ic-divider",
+      "title": "朱红篆符分割",
+      "html": "<section style='margin:30px 0;text-align:center;'><span style='color:#c8b48c;font-size:12px;letter-spacing:6px;font-family:serif;'><span leaf=''>❖　❖　❖</span></span></section>",
+      "params": [],
+      "variants": 1
+    }
+  },
+  "skeleton": [
+    { "n": 1, "slot": "cover", "note": "1. 米纸双线 + 朱印封面" },
+    { "n": 2, "slot": "intro", "note": "2. 序字旁注" },
+    { "n": 3, "slot": "body", "note": "3. 居中篆印编号章节" },
+    { "n": 4, "slot": "cta", "note": "4. 诗句金句" }
+  ],
+  "recipes": {
+    "品牌调性": ["cover 米纸 + intro 序 + heading 居中 + gallery 水墨图", "quote 诗句 + divider 篆符"],
+    "节气书信": ["cover + 三段正文 + quote + 落款"]
+  },
+  "sourceHash": "ink-chinese-v1"
+}

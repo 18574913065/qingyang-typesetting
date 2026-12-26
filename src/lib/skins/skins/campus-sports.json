@@ -1,0 +1,81 @@
+{
+  "id": "campus-sports",
+  "name": "校园运动会",
+  "accent": "#1f6fd0",
+  "surface": "#ffffff",
+  "styleName": "彩条蓝块",
+  "colors": {
+    "主色": "#1f6fd0",
+    "辅色": "#2fae7f",
+    "浅蓝背景": "#eef5fd",
+    "标题色": "#14406f",
+    "正文色": "#2b3a4a",
+    "次要": "#5b7a9c",
+    "边框": "#d8e7f9",
+    "分隔线": "#c3d9f2"
+  },
+  "map": {
+    "cover": {
+      "key": "cs-cover",
+      "title": "四色彩条 + 浅蓝标题块",
+      "html": "<section style='margin:0 0 26px;'><table style='width:100%;border-collapse:collapse;table-layout:fixed;'><tbody><tr><td style='height:9px;background-color:#2fae7f;font-size:0;line-height:0;'><span leaf=''><br></span></td><td style='height:9px;background-color:#5ec8a5;font-size:0;line-height:0;'><span leaf=''><br></span></td><td style='height:9px;background-color:#f6c445;font-size:0;line-height:0;'><span leaf=''><br></span></td><td style='height:9px;background-color:#1f6fd0;font-size:0;line-height:0;'><span leaf=''><br></span></td></tr></tbody></table><section style='padding:22px 20px 20px;background-color:#eef5fd;'><p style='margin:0 0 12px;font-size:11px;letter-spacing:3px;color:#5b7a9c;'><span leaf=''>{{眉标}}</span></p><p style='margin:0 0 14px;font-size:29px;line-height:1.35;font-weight:bold;color:#14406f;letter-spacing:1px;'><span leaf=''>{{主标题}}</span></p><p style='margin:0;font-size:13px;line-height:1.85;color:#4a6c93;'><span leaf=''>{{副标题}}</span></p></section></section>",
+      "params": ["眉标", "主标题", "副标题"],
+      "variants": 1
+    },
+    "intro": {
+      "key": "cs-intro",
+      "title": "浅蓝信息块",
+      "html": "<section style='margin:0 0 24px;padding:16px 18px;background-color:#f4f9ff;border:1px solid #d8e7f9;border-radius:10px;'><p style='margin:0 0 8px;font-size:10px;letter-spacing:2px;color:#1f6fd0;'><span leaf=''>NOTICE</span></p><p style='margin:0;font-size:15px;line-height:1.9;color:#2b3a4a;'><span leaf=''>{{内容}}</span></p></section>",
+      "params": ["内容"],
+      "variants": 1
+    },
+    "heading": {
+      "key": "cs-heading",
+      "title": "蓝色圆角方块编号",
+      "html": "<section style='margin:32px 0 18px;'><table style='width:100%;border-collapse:collapse;'><tbody><tr><td style='width:44px;padding:0 12px 0 0;vertical-align:middle;'><span style='display:inline-block;width:30px;height:30px;line-height:30px;text-align:center;background-color:#1f6fd0;color:#ffffff;font-size:14px;font-weight:bold;border-radius:7px;'><span leaf=''>{{编号}}</span></span></td><td style='padding:0;vertical-align:middle;'><p style='margin:0;font-size:19px;font-weight:bold;color:#14406f;letter-spacing:0.5px;'><span leaf=''>{{标题}}</span></p></td></tr></tbody></table><section style='height:2px;background-color:#d8e7f9;margin-top:12px;'><span leaf=''><br></span></section></section>",
+      "params": ["编号", "标题"],
+      "variants": 1
+    },
+    "toc": null,
+    "quote": {
+      "key": "cs-quote",
+      "title": "蓝底白字高亮块",
+      "html": "<section style='margin:0 0 24px;padding:20px 20px 18px;background-color:#1f6fd0;border-radius:12px;'><p style='margin:0 0 12px;font-size:11px;letter-spacing:3px;color:#a9cdf6;'><span leaf=''>CHEER UP</span></p><p style='margin:0 0 10px;font-size:16px;line-height:1.85;color:#ffffff;font-weight:bold;'><span leaf=''>{{金句}}</span></p><p style='margin:0;text-align:right;font-size:12px;color:#bcd8f8;'><span leaf=''>{{署名}}</span></p></section>",
+      "params": ["金句", "署名"],
+      "variants": 1
+    },
+    "stats": {
+      "key": "cs-stats",
+      "title": "白底蓝框三列",
+      "html": "<section style='margin:0 0 24px;'><table style='width:100%;border-collapse:separate;border-spacing:8px;table-layout:fixed;'><tbody><tr><td style='padding:16px 6px;background-color:#ffffff;border:1px solid #d8e7f9;border-top:3px solid #1f6fd0;border-radius:8px;text-align:center;'><p style='margin:0 0 4px;font-size:17px;line-height:1.2;font-weight:bold;color:#14406f;'><span leaf=''>{{数值1}}</span></p><p style='margin:0;font-size:11px;line-height:1.6;color:#5b7a9c;'><span leaf=''>{{标签1}}</span></p></td><td style='padding:16px 6px;background-color:#ffffff;border:1px solid #d8e7f9;border-top:3px solid #2fae7f;border-radius:8px;text-align:center;'><p style='margin:0 0 4px;font-size:17px;line-height:1.2;font-weight:bold;color:#14406f;'><span leaf=''>{{数值2}}</span></p><p style='margin:0;font-size:11px;line-height:1.6;color:#5b7a9c;'><span leaf=''>{{标签2}}</span></p></td><td style='padding:16px 6px;background-color:#ffffff;border:1px solid #d8e7f9;border-top:3px solid #f6c445;border-radius:8px;text-align:center;'><p style='margin:0 0 4px;font-size:17px;line-height:1.2;font-weight:bold;color:#14406f;'><span leaf=''>{{数值3}}</span></p><p style='margin:0;font-size:11px;line-height:1.6;color:#5b7a9c;'><span leaf=''>{{标签3}}</span></p></td></tr></tbody></table></section>",
+      "params": ["数值1", "标签1", "数值2", "标签2", "数值3", "标签3"],
+      "variants": 1
+    },
+    "gallery": {
+      "key": "cs-gallery",
+      "title": "蓝边圆角图",
+      "html": "<section style='margin:0 0 20px;padding:5px;background-color:#ffffff;border:2px solid #d8e7f9;border-radius:12px;'><img src='{{图片URL}}' style='display:block;width:100%;height:auto;border-radius:8px;' /></section>",
+      "params": ["图片URL"],
+      "variants": 1
+    },
+    "dialogue": null,
+    "divider": {
+      "key": "cs-divider",
+      "title": "蓝绿方块分割",
+      "html": "<section style='margin:30px 0;text-align:center;'><span style='color:#1f6fd0;font-size:10px;letter-spacing:8px;'><span leaf=''>■ ■ ■</span></span></section>",
+      "params": [],
+      "variants": 1
+    }
+  },
+  "skeleton": [
+    { "n": 1, "slot": "cover", "note": "1. 彩条 + 浅蓝标题块" },
+    { "n": 2, "slot": "intro", "note": "2. 浅蓝信息块" },
+    { "n": 3, "slot": "body", "note": "3. 蓝色方块编号章节" },
+    { "n": 4, "slot": "cta", "note": "4. 蓝底白字高亮" }
+  ],
+  "recipes": {
+    "活动通知": ["cover 彩条 + intro 信息块 + heading 蓝方块 + stats 三列", "quote 蓝底高亮 + divider 方块"],
+    "赛程公布": ["cover + 时间地点 stats + 赛程列表 + gallery 现场图"]
+  },
+  "sourceHash": "campus-sports-v1"
+}

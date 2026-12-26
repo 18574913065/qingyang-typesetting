@@ -1,0 +1,192 @@
+{
+  "id": "olive-journal",
+  "name": "橄榄手记",
+  "accent": "#1e1f23",
+  "colors": {
+    "主题墨色（强调/CTA/深底）": "#1e1f23",
+    "标题色": "#23251d",
+    "正文色": "#4d4f46",
+    "次要文字": "#65675e",
+    "弱化文字": "#9ea096",
+    "边框/分隔线": "#bfc1b7",
+    "米白背景": "#fdfdf8",
+    "浅橄榄灰背景": "#eeefe9",
+    "标签浅底": "#e5e7e0",
+    "强调橙（关键词下划线/前导词/CTA）": "#ed7b2f",
+    "陶土棕装饰（进行中/次强调）": "#d4c9b8"
+  },
+  "colorTokens": {
+    "accent": "#1e1f23",
+    "text": "#23251d",
+    "textMuted": "#65675e",
+    "border": "#bfc1b7",
+    "accentSoft": "#fdfdf8"
+  },
+  "map": {
+    "cover": {
+      "key": "2",
+      "title": "## 组件 2 头图卡 hero-card",
+      "html": "<section style=\"background:{{t.accentSoft}};border:1px solid {{t.border}};border-radius:6px;overflow:hidden;font-family:'IBM Plex Sans',-apple-system,system-ui,sans-serif;\">\n  <section style=\"padding:28px 24px 22px;\">\n    <section style=\"display:flex;align-items:center;gap:8px;margin-bottom:22px;\">\n      <span style=\"width:8px;height:8px;background:{{t.accent}};border-radius:50%;display:inline-block;overflow:hidden;vertical-align:middle;font-size:0;line-height:0;\"><span leaf=\"\">&nbsp;</span></span>\n      <span style=\"font-size:10px;font-weight:700;letter-spacing:3px;color:{{t.textMuted}};\"><span leaf=\"\">{{内刊标签}}</span></span>\n      <span style=\"flex:1;height:1px;background:{{t.border}};display:inline-block;overflow:hidden;vertical-align:middle;font-size:0;line-height:0;\"><span leaf=\"\">&nbsp;</span></span>\n      <span style=\"font-size:10px;color:{{t.textMuted}};font-weight:500;font-variant-numeric:tabular-nums;\"><span leaf=\"\">{{日期}}</span></span>\n    </section>\n    <section style=\"display:flex;align-items:stretch;gap:18px;\">\n      <section style=\"flex:1;min-width:0;\">\n        <p style=\"font-size:14px;color:{{t.textMuted}};margin:0 0 8px;letter-spacing:0.3px;text-decoration:line-through;\"><span leaf=\"\">{{旧标题占位}}</span></p>\n        <p style=\"font-size:24px;font-weight:800;color:{{t.text}};margin:0 0 10px;line-height:1.15;letter-spacing:-0.75px;\">\n          <span leaf=\"\">{{主标题}}</span><span style=\"color:{{t.text}};\"><span leaf=\"\">&nbsp;·&nbsp;</span></span><span style=\"border-bottom:3px solid #e5e7e0;\"><span leaf=\"\">{{强调词}}</span></span>\n        </p>\n        <section style=\"display:flex;align-items:center;gap:4px;margin-bottom:12px;\">\n          <span style=\"width:22px;height:3px;background:{{t.accent}};border-radius:2px;display:inline-block;overflow:hidden;vertical-align:middle;font-size:0;line-height:0;\"><span leaf=\"\">&nbsp;</span></span>\n          <span style=\"width:8px;height:3px;background:{{t.border}};border-radius:2px;display:inline-block;overflow:hidden;vertical-align:middle;font-size:0;line-height:0;\"><span leaf=\"\">&nbsp;</span></span>\n        </section>\n        <p style=\"font-size:13px;color:{{t.textMuted}};margin:0;line-height:1.7;\"><span leaf=\"\">{{副标题说明}}</span></p>\n      </section>\n      <section style=\"flex-shrink:0;width:112px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:{{t.accentSoft}};border:1px dashed {{t.border}};border-radius:6px;padding:8px;\">\n        <svg width=\"72\" height=\"72\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" style=\"display:block;\">\n          <ellipse cx=\"32\" cy=\"36\" rx=\"22\" ry=\"18\" fill=\"none\" stroke=\"{{t.text}}\" stroke-width=\"2\"></ellipse>\n          <circle cx=\"26\" cy=\"30\" r=\"3\" fill=\"{{t.text}}\"></circle>\n          <circle cx=\"38\" cy=\"30\" r=\"3\" fill=\"{{t.text}}\"></circle>\n          <path d=\"M28 40 Q32 44 36 40\" fill=\"none\" stroke=\"{{t.text}}\" stroke-width=\"1.5\"></path>\n          <path d=\"M12 34 L8 28 M52 34 L56 28\" stroke=\"{{t.border}}\" stroke-width=\"2\" stroke-linecap=\"round\"></path>\n        </svg>\n        <span style=\"font-size:8px;font-weight:700;color:{{t.textMuted}};letter-spacing:1px;margin-top:4px;\"><span leaf=\"\">DOODLE</span></span>\n      </section>\n    </section>\n  </section>\n  <section style=\"background:{{t.accent}};padding:11px 24px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;\">\n    <p style=\"font-size:12px;color:rgba(255,255,255,0.92);margin:0;font-weight:600;\"><span leaf=\"\">{{底部摘要}}</span></p>\n    <section style=\"display:flex;gap:6px;flex-wrap:wrap;\">\n      <span style=\"background:#e5e7e0;color:{{t.text}};padding:3px 8px;border-radius:4px;font-size:8px;font-weight:700;border:1px solid {{t.border}};\"><span leaf=\"\">{{标签1}}</span></span>\n      <span style=\"background:#e5e7e0;color:{{t.text}};padding:3px 8px;border-radius:4px;font-size:8px;font-weight:700;border:1px solid {{t.border}};\"><span leaf=\"\">{{标签2}}</span></span>\n    </section>\n  </section>\n</section>",
+      "params": [
+        "内刊标签",
+        "日期",
+        "旧标题占位",
+        "主标题",
+        "强调词",
+        "副标题说明",
+        "底部摘要",
+        "标签1",
+        "标签2"
+      ],
+      "variants": 1
+    },
+    "intro": {
+      "key": "14",
+      "title": "## 组件 14 编者按 editors-note",
+      "html": "<section style=\"margin-top:24px;\">\n  <section style=\"background:{{t.accentSoft}};border:1px solid {{t.border}};border-radius:6px;overflow:hidden;font-family:'IBM Plex Sans',-apple-system,sans-serif;\">\n    <section style=\"padding:10px 16px;background:{{t.accent}};display:flex;align-items:center;justify-content:space-between;gap:10px;\">\n      <p style=\"margin:0;font-size:10px;font-weight:800;letter-spacing:2px;color:#ffffff;\"><span leaf=\"\">{{批注标签}}</span></p>\n      <span style=\"font-size:10px;color:rgba(255,255,255,0.65);\"><span leaf=\"\">{{批注小字}}</span></span>\n    </section>\n    <section style=\"padding:16px 18px 18px;background:{{t.accentSoft}};\">\n      <p style=\"margin:0;font-size:14px;line-height:1.9;color:{{t.text}};text-align:justify;\"><span leaf=\"\">{{编者按正文}}</span></p>\n    </section>\n  </section>\n</section>",
+      "params": [
+        "批注标签",
+        "批注小字",
+        "编者按正文"
+      ],
+      "variants": 1
+    },
+    "heading": {
+      "key": "3",
+      "title": "## 组件 3 章节标题 section-title",
+      "html": "<section style=\"margin-top:24px;\">\n  <section style=\"font-family:'IBM Plex Sans',-apple-system,sans-serif;\">\n    <section style=\"display:flex;align-items:center;gap:14px;\">\n      <section style=\"text-align:center;flex-shrink:0;\">\n        <p style=\"margin:0;font-size:24px;font-weight:800;color:{{t.text}};line-height:1;letter-spacing:-2px;\"><span leaf=\"\">{{编号}}</span></p>\n        <p style=\"margin:0;font-size:8px;font-weight:700;color:{{t.textMuted}};letter-spacing:2px;\"><span leaf=\"\">PART</span></p>\n      </section>\n      <span style=\"width:1px;height:36px;background:{{t.border}};flex-shrink:0;display:inline-block;overflow:hidden;vertical-align:middle;font-size:0;line-height:0;\"><span leaf=\"\">&nbsp;</span></span>\n      <section>\n        <p style=\"margin:0 0 1px;font-size:17px;font-weight:800;color:{{t.text}};letter-spacing:0.2px;\"><span leaf=\"\">{{标题}}</span></p>\n        <p style=\"margin:0;font-size:11px;font-weight:600;color:{{t.textMuted}};letter-spacing:1.2px;\"><span leaf=\"\">{{副标题}}</span></p>\n      </section>\n    </section>\n  </section>\n</section>",
+      "params": [
+        "编号",
+        "标题",
+        "副标题"
+      ],
+      "variants": 1
+    },
+    "toc": null,
+    "quote": {
+      "key": "15",
+      "title": "## 组件 15 重点观点卡 key-point-card",
+      "html": "<section style=\"margin-top:24px;\">\n  <section style=\"font-family:'IBM Plex Sans',-apple-system,sans-serif;\">\n    <section style=\"background:{{t.accentSoft}};border-radius:6px;padding:16px 18px;border:1px solid {{t.border}};\">\n      <p style=\"font-size:14px;color:{{t.text}};margin:0;line-height:1.8;text-align:justify;\">\n        <strong style=\"color:{{t.text}};border-bottom:3px solid #ed7b2f;\"><span leaf=\"\">{{重点观点}}</span></strong><span leaf=\"\">&nbsp;{{补充说明}}</span>\n      </p>\n    </section>\n  </section>\n</section>",
+      "params": [
+        "重点观点",
+        "补充说明"
+      ],
+      "variants": 1
+    },
+    "stats": {
+      "key": "20",
+      "title": "## 组件 20 图表占位卡 chart-card",
+      "html": "<section style=\"margin-top:24px;\">\n  <section style=\"padding:18px;border-radius:6px;background:{{t.accentSoft}};border:1px solid {{t.border}};text-align:center;font-family:'IBM Plex Sans',-apple-system,sans-serif;\">\n    <p style=\"margin:0 0 12px;font-size:12px;color:{{t.textMuted}};font-weight:700;letter-spacing:1px;\"><span leaf=\"\">{{图表标签}}</span></p>\n    <section style=\"min-height:140px;border-radius:6px;background:{{t.accentSoft}};display:flex;align-items:center;justify-content:center;border:1px dashed {{t.border}};\">\n      <span style=\"font-size:14px;color:{{t.text}};\"><span leaf=\"\">{{占位说明}}</span></span>\n    </section>\n  </section>\n</section>",
+      "params": [
+        "图表标签",
+        "占位说明"
+      ],
+      "variants": 1
+    },
+    "gallery": {
+      "key": "19",
+      "title": "## 组件 19 图片卡 image-card",
+      "html": "<section style=\"margin-top:24px;\">\n  <figure style=\"font-family:'IBM Plex Sans',-apple-system,sans-serif;margin:0;\">\n    <section style=\"border-radius:6px;overflow:hidden;border:1px solid {{t.border}};display:block;\">\n      <span leaf=\"\"><img src=\"{{图片URL}}\" alt=\"图片\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\"></span>\n    </section>\n    <figcaption style=\"font-size:13px;line-height:1.7;color:{{t.textMuted}};text-align:center;margin-top:10px;\"><span leaf=\"\">{{图片说明}}</span></figcaption>\n  </figure>\n</section>",
+      "params": [
+        "图片URL",
+        "图片说明"
+      ],
+      "variants": 1
+    },
+    "dialogue": null,
+    "divider": {
+      "key": "17",
+      "title": "## 组件 17 分割点 divider-dots",
+      "html": "<section style=\"margin-top:24px;\">\n  <section style=\"display:flex;align-items:center;justify-content:center;gap:10px;font-family:'IBM Plex Sans',-apple-system,sans-serif;\">\n    <span style=\"width:8px;height:8px;border-radius:50%;background:{{t.text}};display:inline-block;overflow:hidden;vertical-align:middle;font-size:0;line-height:0;\"><span leaf=\"\">{{内容}}</span></span>\n    <span style=\"width:8px;height:8px;border-radius:50%;background:{{t.border}};display:inline-block;overflow:hidden;vertical-align:middle;font-size:0;line-height:0;\"><span leaf=\"\">&nbsp;</span></span>\n    <span style=\"width:8px;height:8px;border-radius:50%;background:#ed7b2f;display:inline-block;overflow:hidden;vertical-align:middle;font-size:0;line-height:0;\"><span leaf=\"\">&nbsp;</span></span>\n  </section>\n</section>",
+      "params": [
+        "内容"
+      ],
+      "variants": 1
+    },
+    "note": null,
+    "list": null
+  },
+  "skeleton": [
+    {
+      "n": 1,
+      "slot": "cover",
+      "note": "1. 头图卡（组件2 hero-card，唯一一处，不设 margin-top）"
+    },
+    {
+      "n": 2,
+      "slot": "intro",
+      "note": "2. 开篇编者按（组件14 editors-note，可选，仅原文有独立引言/背景说明时使用）"
+    },
+    {
+      "n": 3,
+      "slot": "body",
+      "note": "3. 第一章（组件3 section-title，默认分节样式，编号01）"
+    },
+    {
+      "n": 4,
+      "slot": "body",
+      "note": "4. 第二章…第N章（同上结构，编号递增；章节之间如需轻量过渡可插组件4，需要强调型分节可插组件5/6， 但一篇文章内分"
+    },
+    {
+      "n": 5,
+      "slot": "cta",
+      "note": "5. 全文收束（四选一或组合，按文章类型定，见下方配方表）： 组件31 暗色摘要边框（金句收束，全文≤1处）/ 组件30"
+    },
+    {
+      "n": 6,
+      "slot": "body",
+      "note": "6. 常见问题（组件25 faq-listing，可选）"
+    },
+    {
+      "n": 7,
+      "slot": "cta",
+      "note": "7. 固定签名段落（组件10 正文段落，SKILL.md 固定文案第一段，ending-actions 之前）"
+    },
+    {
+      "n": 8,
+      "slot": "cta",
+      "note": "8. 作者签名条（组件33 author-signature，可选）"
+    },
+    {
+      "n": 9,
+      "slot": "cta",
+      "note": "9. 结尾行动区（组件28 ending-actions，{{文末互动引导}} 用 SKILL.md 固定文案第二段）"
+    },
+    {
+      "n": 10,
+      "slot": "cta",
+      "note": "10. 隐藏标记（外层容器之外，全文最后一个元素）"
+    }
+  ],
+  "recipes": {
+    "教程/操作指南": [
+      "头图卡2 + 章节标题3 + 步骤内联标题7 + 正文段落10 + 行内代码段落11 + 无序列表13",
+      "流程示意图23、常见问题列表25、图片卡19"
+    ],
+    "盘点/工具清单": [
+      "头图卡2 + 章节标题3 + 条目列表卡24 + 对比摘要卡21/精简对照表22 + 图片卡19",
+      "路线胶囊组29、信任墙27"
+    ],
+    "观点/深度分析": [
+      "头图卡2 + 章节标题3 + 强调标题8 + 正文段落10 + 重点观点卡15 + 暗色摘要边框31",
+      "编者按14、新旧对照段落12"
+    ],
+    "数据复盘/报告": [
+      "头图卡2 + 期号徽章条6 + 前导词标题9 + 图表占位卡20 + 精简对照表22 + 暗色摘要分栏30",
+      "流程示意图23、行内代码段落11（指标术语）"
+    ],
+    "访谈/人物特稿": [
+      "头图卡2 + 章节标题3 + 编者按14 + 正文段落10 + 案例时间线26 + 作者签名条33",
+      "新旧对照段落12（观点前后变化）、暗色摘要边框31（引语收束）"
+    ],
+    "生活/情感随笔": [
+      "头图卡2 + 内刊标签条4 + 正文段落10 + 分割点17 + 重点观点卡15",
+      "摘要横幅条32"
+    ],
+    "案例实战": [
+      "头图卡2 + 章节标题3 + 案例时间线26 + 对比摘要卡21 + 结尾内容块34",
+      "信任墙27、重点观点卡15"
+    ]
+  },
+  "sourceHash": "aa7effb3"
+}

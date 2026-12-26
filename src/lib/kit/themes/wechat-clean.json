@@ -1,0 +1,73 @@
+{
+  "id": "wechat-clean",
+  "name": "微信极简",
+  "accent": "#07C160",
+  "colors": {
+    "主色": "#07C160",
+    "标题色": "#1F2329",
+    "正文色": "#2C3038",
+    "次要文字色": "#646A73",
+    "辅助文字色": "#8F959E",
+    "边框色": "#E5E6EB",
+    "浅底": "#F5F6F7"
+  },
+  "map": {
+    "cover": null,
+    "intro": {
+      "key": "clean-intro",
+      "title": "极简导语卡",
+      "html": "<section style=\"margin:8px 0 24px;padding:14px 16px;background:{{t.accentSoft}};border-left:3px solid {{t.accent}};border-radius:6px;\">\n  <p style=\"margin:0;font-size:14px;line-height:1.8;color:{{t.text}};\"><span leaf=\"\">{{导语正文}}</span></p>\n</section>",
+      "params": ["导语正文"],
+      "variants": 1
+    },
+    "heading": {
+      "key": "clean-heading",
+      "title": "极简左竖线章节标题",
+      "html": "<section style=\"margin:32px 0 14px;padding-left:12px;border-left:3px solid {{t.accent}};\">\n  <p style=\"margin:0 0 2px;font-size:11px;font-weight:600;color:{{t.accent}};letter-spacing:1px;\"><span leaf=\"\">PART 01</span></p>\n  <h3 style=\"margin:0;font-size:18px;font-weight:700;line-height:1.45;color:{{t.text}};\"><span leaf=\"\">{{章节标题}}</span></h3>\n</section>",
+      "params": ["章节标题"],
+      "variants": 1
+    },
+    "toc": {
+      "key": "clean-toc",
+      "title": "极简要点目录",
+      "html": "<section style=\"margin:8px 0 24px;padding:14px 16px;border:1px solid {{t.border}};border-radius:8px;background:#FAFAFA;\">\n  <p style=\"margin:0 0 8px;font-size:12px;font-weight:600;color:{{t.textMuted}};letter-spacing:1px;\"><span leaf=\"\">本文导读</span></p>\n  <p style=\"margin:0 0 4px;font-size:13px;color:{{t.text}};line-height:1.7;\"><span leaf=\"\">01 · {{看点一}}</span></p>\n  <p style=\"margin:0 0 4px;font-size:13px;color:{{t.text}};line-height:1.7;\"><span leaf=\"\">02 · {{看点二}}</span></p>\n  <p style=\"margin:0;font-size:13px;color:{{t.text}};line-height:1.7;\"><span leaf=\"\">03 · {{看点三}}</span></p>\n</section>",
+      "params": ["看点一", "看点二", "看点三"],
+      "variants": 1
+    },
+    "quote": {
+      "key": "clean-quote",
+      "title": "极简金句引用",
+      "html": "<section style=\"margin:20px 0;padding:14px 16px;background:#F7F8FA;border-left:3px solid {{t.border}};border-radius:4px;\">\n  <p style=\"margin:0;font-size:15px;line-height:1.8;color:{{t.text}};\"><span leaf=\"\">{{金句内容}}</span></p>\n</section>",
+      "params": ["金句内容"],
+      "variants": 1
+    },
+    "stats": {
+      "key": "clean-stats",
+      "title": "极简双列数据卡",
+      "html": "<section style=\"display:flex;gap:10px;margin:18px 0;\">\n  <section style=\"flex:1;padding:14px 12px;border:1px solid {{t.border}};border-radius:8px;text-align:center;background:#FFFFFF;\">\n    <p style=\"margin:0 0 4px;font-size:22px;font-weight:700;color:{{t.accent}};line-height:1.2;\"><span leaf=\"\">{{数字}}</span></p>\n    <p style=\"margin:0;font-size:12px;color:{{t.textMuted}};\"><span leaf=\"\">{{说明}}</span></p>\n  </section>\n  <section style=\"flex:1;padding:14px 12px;border:1px solid {{t.border}};border-radius:8px;text-align:center;background:#FFFFFF;\">\n    <p style=\"margin:0 0 4px;font-size:22px;font-weight:700;color:{{t.accent}};line-height:1.2;\"><span leaf=\"\">{{数字}}</span></p>\n    <p style=\"margin:0;font-size:12px;color:{{t.textMuted}};\"><span leaf=\"\">{{说明}}</span></p>\n  </section>\n</section>",
+      "params": ["数字", "说明"],
+      "variants": 1
+    },
+    "gallery": {
+      "key": "clean-gallery",
+      "title": "极简圆角图框",
+      "html": "<section style=\"margin:14px 0;overflow:hidden;border-radius:8px;\">\n  <span leaf=\"\"><img src=\"{{图片URL}}\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;border-radius:8px;\"></span>\n</section>",
+      "params": ["图片URL"],
+      "variants": 1
+    },
+    "dialogue": null,
+    "divider": {
+      "key": "clean-divider",
+      "title": "极简细分割线",
+      "html": "<section style=\"margin:24px 0;height:1px;background:{{t.border}};\"><span leaf=\"\"><br></span></section>",
+      "params": [],
+      "variants": 1
+    }
+  },
+  "skeleton": [
+    { "n": 1, "slot": "intro", "note": "极简导语卡" },
+    { "n": 2, "slot": "body", "note": "正文内容" }
+  ],
+  "recipes": {},
+  "sourceHash": "wechat-clean-v1"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "orange-cards",
+  "name": "橘色卡片",
+  "accent": "#e8792a",
+  "surface": "#fffaf4",
+  "styleName": "暖橘便签",
+  "colors": {
+    "主色": "#b8500f",
+    "辅色": "#e8792a",
+    "浅米背景": "#fdf1e5",
+    "标题色": "#8f3c0a",
+    "正文色": "#4a3a30",
+    "次要": "#8a6a52",
+    "边框": "#f0b98c",
+    "分隔线": "#f6d9bf"
+  },
+  "map": {
+    "cover": {
+      "key": "oc-cover",
+      "title": "杏色圆角块 + 橙左条",
+      "html": "<section style='margin:0 0 28px;padding:26px 22px;background-color:#fdf1e5;border-left:6px solid #e8792a;border-radius:0 16px 16px 0;'><p style='margin:0 0 12px;font-size:11px;letter-spacing:3px;color:#c98a4e;'><span leaf=''>{{眉标}}</span></p><p style='margin:0 0 14px;font-size:28px;line-height:1.4;font-weight:bold;color:#8f3c0a;letter-spacing:1px;'><span leaf=''>{{主标题}}</span></p><p style='margin:0;font-size:13px;line-height:1.85;color:#8a6a52;'><span leaf=''>{{副标题}}</span></p></section>",
+      "params": ["眉标", "主标题", "副标题"],
+      "variants": 1
+    },
+    "intro": {
+      "key": "oc-intro",
+      "title": "白底橙虚线便签",
+      "html": "<section style='margin:0 0 24px;padding:16px 18px;background-color:#ffffff;border:1px dashed #f0b98c;border-radius:12px;'><p style='margin:0 0 8px;font-size:10px;letter-spacing:2px;color:#e8792a;'><span leaf=''>NOTE</span></p><p style='margin:0;font-size:15px;line-height:1.9;color:#4a3a30;'><span leaf=''>{{内容}}</span></p></section>",
+      "params": ["内容"],
+      "variants": 1
+    },
+    "heading": {
+      "key": "oc-heading",
+      "title": "大号浅橙数字 + 标题",
+      "html": "<section style='margin:34px 0 18px;'><table style='width:100%;border-collapse:collapse;'><tbody><tr><td style='width:54px;padding:0 12px 0 0;vertical-align:bottom;'><p style='margin:0;font-size:34px;line-height:1;font-weight:bold;color:#f7c9a6;letter-spacing:0;'><span leaf=''>{{编号}}</span></p></td><td style='padding:0 0 4px;vertical-align:bottom;'><p style='margin:0;font-size:19px;font-weight:bold;color:#b8500f;letter-spacing:0.5px;'><span leaf=''>{{标题}}</span></p></td></tr></tbody></table><section style='height:2px;background-color:#fbe6d4;margin-top:12px;'><span leaf=''><br></span></section></section>",
+      "params": ["编号", "标题"],
+      "variants": 1
+    },
+    "toc": null,
+    "quote": {
+      "key": "oc-quote",
+      "title": "橙引号便签卡",
+      "html": "<section style='margin:0 0 24px;padding:16px 18px 16px;background-color:#fdf1e5;border-radius:14px;'><p style='margin:0 0 6px;font-size:26px;line-height:0.9;color:#f0b98c;font-weight:bold;'><span leaf=''>“</span></p><p style='margin:0;font-size:15px;line-height:1.9;color:#8f3c0a;font-weight:bold;'><span leaf=''>{{金句}}</span></p><p style='margin:10px 0 0;text-align:right;font-size:12px;color:#a98363;'><span leaf=''>{{署名}}</span></p></section>",
+      "params": ["金句", "署名"],
+      "variants": 1
+    },
+    "stats": {
+      "key": "oc-stats",
+      "title": "三列白卡橙边",
+      "html": "<section style='margin:0 0 24px;'><table style='width:100%;border-collapse:separate;border-spacing:8px;table-layout:fixed;'><tbody><tr><td style='padding:16px 6px;background-color:#ffffff;border:1px solid #f6d9bf;border-radius:12px;text-align:center;'><p style='margin:0 0 4px;font-size:22px;line-height:1.15;font-weight:bold;color:#b8500f;'><span leaf=''>{{数值1}}</span></p><p style='margin:0;font-size:11px;line-height:1.6;color:#a98363;'><span leaf=''>{{标签1}}</span></p></td><td style='padding:16px 6px;background-color:#ffffff;border:1px solid #f6d9bf;border-radius:12px;text-align:center;'><p style='margin:0 0 4px;font-size:22px;line-height:1.15;font-weight:bold;color:#b8500f;'><span leaf=''>{{数值2}}</span></p><p style='margin:0;font-size:11px;line-height:1.6;color:#a98363;'><span leaf=''>{{标签2}}</span></p></td><td style='padding:16px 6px;background-color:#ffffff;border:1px solid #f6d9bf;border-radius:12px;text-align:center;'><p style='margin:0 0 4px;font-size:22px;line-height:1.15;font-weight:bold;color:#b8500f;'><span leaf=''>{{数值3}}</span></p><p style='margin:0;font-size:11px;line-height:1.6;color:#a98363;'><span leaf=''>{{标签3}}</span></p></td></tr></tbody></table></section>",
+      "params": ["数值1", "标签1", "数值2", "标签2", "数值3", "标签3"],
+      "variants": 1
+    },
+    "gallery": {
+      "key": "oc-gallery",
+      "title": "白框橙边图",
+      "html": "<section style='margin:0 0 20px;padding:6px;background-color:#ffffff;border:1px solid #f6d9bf;border-radius:14px;'><img src='{{图片URL}}' style='display:block;width:100%;height:auto;border-radius:9px;' /></section>",
+      "params": ["图片URL"],
+      "variants": 1
+    },
+    "dialogue": null,
+    "divider": {
+      "key": "oc-divider",
+      "title": "暖橙圆点分割",
+      "html": "<section style='margin:30px 0;text-align:center;'><span style='color:#f0b98c;font-size:10px;letter-spacing:9px;'><span leaf=''>● ● ●</span></span></section>",
+      "params": [],
+      "variants": 1
+    }
+  },
+  "skeleton": [
+    { "n": 1, "slot": "cover", "note": "1. 杏色圆角块封面" },
+    { "n": 2, "slot": "intro", "note": "2. 虚线便签" },
+    { "n": 3, "slot": "body", "note": "3. 大号数字章节" },
+    { "n": 4, "slot": "cta", "note": "4. 便签金句" }
+  ],
+  "recipes": {
+    "轻松资讯": ["cover 杏色块 + intro 便签 + heading 大号数字 + stats 白卡", "quote 便签 + divider 圆点"],
+    "产品说明": ["cover + 多段卡片正文 + gallery + quote"]
+  },
+  "sourceHash": "orange-cards-v1"
+}

@@ -1,0 +1,207 @@
+{
+  "id": "graphite-minimal",
+  "name": "石墨极简",
+  "accent": "#52525B",
+  "colors": {
+    "主色（石墨灰）": "#52525B",
+    "标题色（深炭）": "#27272A",
+    "深灰强调": "#3F3F46",
+    "辅助文字色": "#A1A1AA",
+    "次要文字色": "#71717A",
+    "极细线色": "#E4E4E7",
+    "标签底色": "#F4F4F5",
+    "极浅灰底": "#FAFAFA",
+    "纯白底": "#FFFFFF",
+    "强调色（暖橙）": "#F97316"
+  },
+  "colorTokens": {
+    "accent": "#52525B",
+    "text": "#27272A",
+    "textMuted": "#A1A1AA",
+    "border": "#E4E4E7"
+  },
+  "map": {
+    "cover": null,
+    "intro": {
+      "key": "2",
+      "title": "## 组件 2 开头引言卡片（纯白 + 上下细线 + 大字金句）",
+      "html": "<section style=\"margin:10px 10px 40px;padding:32px 24px 24px;border-top:1px solid {{t.border}};border-bottom:1px solid {{t.border}};background:#FFFFFF;\">\n  <p style=\"font-size:11px;color:{{t.textMuted}};letter-spacing:2px;margin:0 0 18px;font-weight:400;\">\n    <span leaf=\"\">QUOTE</span>\n  </p>\n  <p style=\"font-size:18px;font-weight:700;color:{{t.text}};margin:0 0 8px;line-height:1.7;letter-spacing:0.5px;\">\n    <span leaf=\"\">{{金句前段}}</span>\n    <span style=\"border-bottom:2px solid {{t.accent}};\"><span leaf=\"\">{{石墨下划线关键词}}</span></span>\n    <span leaf=\"\">{{金句收尾}}</span>\n  </p>\n  <p style=\"text-align:right;font-size:12px;color:{{t.textMuted}};margin:16px 0 0;letter-spacing:1px;\">\n    <span leaf=\"\">—— {{作者名，未知则删整行}}</span>\n  </p>\n</section>",
+      "params": [
+        "金句前段",
+        "石墨下划线关键词",
+        "金句收尾",
+        "作者名，未知则删整行"
+      ],
+      "variants": 1
+    },
+    "heading": {
+      "key": "5",
+      "title": "## 组件 5 章节标题（超大水印编号 + 标题 + 细线）",
+      "html": "<section style=\"margin-top:56px;margin-bottom:32px;padding:0 10px;\">\n  <section style=\"position:relative;padding-bottom:20px;border-bottom:1px solid {{t.border}};\">\n    <p style=\"font-size:48px;font-weight:900;color:{{t.border}};margin:0;line-height:1;letter-spacing:-2px;\">\n      <span leaf=\"\">01</span>\n    </p>\n    <section style=\"margin-top:-8px;\">\n      <p style=\"font-size:10px;color:{{t.textMuted}};font-weight:500;letter-spacing:3px;margin:0 0 6px;text-transform:uppercase;\">\n        <span leaf=\"\">{{ENGLISH TAG}}</span>\n      </p>\n      <h3 style=\"font-size:20px;font-weight:800;color:{{t.text}};margin:0;letter-spacing:0.5px;line-height:1.4;\">\n        <span leaf=\"\">{{中文章节标题}}</span>\n      </h3>\n    </section>\n  </section>\n\n  <!-- 本章节正文内容放在这里 -->\n\n</section>",
+      "params": [
+        "ENGLISH TAG",
+        "中文章节标题"
+      ],
+      "variants": 2
+    },
+    "toc": {
+      "key": "3",
+      "title": "## 组件 3 前言导读区域（本文看点，三列极简线框目录卡）",
+      "html": "<section style=\"padding:0 10px 40px;\">\n  <p style=\"font-size:11px;color:{{t.textMuted}};margin:0 0 16px;letter-spacing:2px;\">\n    <span leaf=\"\">本文看点</span>\n  </p>\n  <section style=\"display:flex;justify-content:space-between;\">\n    <section style=\"flex:1;background:#FAFAFA;border-top:1px solid {{t.border}};padding:18px 12px 16px;margin-right:8px;\">\n      <p style=\"font-size:11px;color:{{t.textMuted}};font-weight:500;margin:0 0 8px;letter-spacing:1px;\"><span leaf=\"\">01</span></p>\n      <p style=\"font-size:13px;font-weight:700;color:{{t.text}};margin:0;line-height:1.5;\"><span leaf=\"\">{{看点一}}</span></p>\n    </section>\n    <section style=\"flex:1;background:#FAFAFA;border-top:1px solid {{t.border}};padding:18px 12px 16px;margin-right:8px;\">\n      <p style=\"font-size:11px;color:{{t.textMuted}};font-weight:500;margin:0 0 8px;letter-spacing:1px;\"><span leaf=\"\">02</span></p>\n      <p style=\"font-size:13px;font-weight:700;color:{{t.text}};margin:0;line-height:1.5;\"><span leaf=\"\">{{看点二}}</span></p>\n    </section>\n    <section style=\"flex:1;background:#FAFAFA;border-top:1px solid {{t.border}};padding:18px 12px 16px;\">\n      <p style=\"font-size:11px;color:{{t.textMuted}};font-weight:500;margin:0 0 8px;letter-spacing:1px;\"><span leaf=\"\">03</span></p>\n      <p style=\"font-size:13px;font-weight:700;color:{{t.text}};margin:0;line-height:1.5;\"><span leaf=\"\">{{看点三}}</span></p>\n    </section>\n  </section>\n</section>",
+      "params": [
+        "看点一",
+        "看点二",
+        "看点三"
+      ],
+      "variants": 1
+    },
+    "quote": {
+      "key": "8a",
+      "title": "### 8a. 石墨竖条金句引用（视觉焦点最强，核心金句）",
+      "html": "<section style=\"border-left:3px solid {{t.accent}};padding:16px 0 16px 24px;margin:0 10px 28px;\">\n  <p style=\"font-size:16px;font-weight:700;color:{{t.text}};margin:0;line-height:1.7;letter-spacing:0.5px;\">\n    <span leaf=\"\">「{{核心观点或关键金句}}」</span>\n  </p>\n</section>",
+      "params": [
+        "核心观点或关键金句"
+      ],
+      "variants": 1
+    },
+    "stats": {
+      "key": "12",
+      "title": "## 组件 12 数据 / 要点卡片组",
+      "html": "<section style=\"display:flex;margin:0 10px 28px;\">\n  <section style=\"flex:1;border:1px solid {{t.border}};padding:22px 16px;margin-right:8px;text-align:center;\">\n    <p style=\"font-size:32px;font-weight:900;color:{{t.text}};margin:0 0 6px;line-height:1;letter-spacing:-1px;\"><span leaf=\"\">{{数字}}</span></p>\n    <p style=\"font-size:11px;color:{{t.textMuted}};margin:0;letter-spacing:1px;\"><span leaf=\"\">{{说明}}</span></p>\n  </section>\n  <section style=\"flex:1;border:1px solid {{t.border}};padding:22px 16px;text-align:center;\">\n    <p style=\"font-size:32px;font-weight:900;color:{{t.text}};margin:0 0 6px;line-height:1;letter-spacing:-1px;\"><span leaf=\"\">{{数字}}</span></p>\n    <p style=\"font-size:11px;color:{{t.textMuted}};margin:0;letter-spacing:1px;\"><span leaf=\"\">{{说明}}</span></p>\n  </section>\n</section>",
+      "params": [
+        "数字",
+        "说明"
+      ],
+      "variants": 3
+    },
+    "gallery": {
+      "key": "14",
+      "title": "## 组件 14 图片容器",
+      "html": "<section style=\"border:1px solid {{t.border}};padding:4px;margin:0 10px 12px;\">\n  <section style=\"margin:0;overflow:hidden;\">\n    <span leaf=\"\"><img src=\"{{图片URL}}\" style=\"max-width:100%;height:auto;display:block;margin:0 auto;\"></span>\n  </section>\n</section>",
+      "params": [
+        "图片URL"
+      ],
+      "variants": 2
+    },
+    "dialogue": null,
+    "divider": {
+      "key": "4",
+      "title": "## 组件 4 章节分割线（1px 石墨细线）",
+      "html": "<section style=\"padding:0 10px;\">\n  <section style=\"height:1px;background:{{t.border}};margin:0;\">\n    <span leaf=\"\"><br></span>\n  </section>\n</section>",
+      "params": [],
+      "variants": 1
+    },
+    "note": {
+      "key": "9c",
+      "title": "### 9c. 踩坑提示（极浅灰底，风险 / 注意事项，内容量大时）",
+      "html": "<section style=\"background:#FAFAFA;border-top:2px solid {{t.text}};padding:18px 22px;margin:0 10px 24px;\">\n  <p style=\"font-size:11px;color:{{t.textMuted}};margin:0 0 10px;letter-spacing:2px;font-weight:500;\">\n    <span leaf=\"\">NOTE</span>\n  </p>\n  <p style=\"font-size:14px;color:{{t.accent}};margin:0;line-height:1.8;\">\n    <span leaf=\"\">{{较多的提示内容}}</span>\n  </p>\n</section>",
+      "params": [
+        "较多的提示内容"
+      ],
+      "variants": 1
+    },
+    "list": {
+      "key": "11b",
+      "title": "### 11b. pill-list（无序要点，石墨圆点前缀 + 说明）",
+      "html": "<section style=\"margin-bottom:14px;\">\n  <p style=\"margin:0 0 6px;\">\n    <span style=\"display:inline-block;font-size:14px;font-weight:700;color:{{t.text}};background:#F4F4F5;padding:3px 10px;border-radius:999px;\"><span style=\"display:inline-block;width:6px;height:6px;background:{{t.accent}};border-radius:50%;margin-right:5px;vertical-align:middle;\"><span leaf=\"\"><br></span></span><span leaf=\"\">{{要点标题}}</span></span>\n  </p>\n  <p style=\"font-size:14px;color:{{t.textMuted}};margin:0;line-height:1.7;text-align:justify;\">\n    <span leaf=\"\">{{要点说明}}</span>\n  </p>\n</section>",
+      "params": [
+        "要点标题",
+        "要点说明"
+      ],
+      "variants": 1
+    }
+  },
+  "variants": {
+    "note.tip": {
+      "key": "9a",
+      "title": "### 9a. 石墨竖条提示条（默认，重要提醒 / 核心结论）",
+      "html": "<section style=\"border-left:3px solid {{t.text}};padding:14px 0 14px 22px;margin:0 10px 24px;\">\n  <p style=\"font-size:14px;font-weight:700;color:{{t.text}};margin:0;line-height:1.8;\">\n    <span leaf=\"\">{{重要提示或核心结论}}</span>\n  </p>\n</section>",
+      "params": [
+        "重要提示或核心结论"
+      ],
+      "variants": 1
+    },
+    "quote.center": {
+      "key": "8d",
+      "title": "### 8d. 居中金句分隔（章节间的过渡金句）",
+      "html": "<p style=\"font-size:15px;margin:0 10px 24px;text-align:center;color:{{t.text}};font-weight:700;letter-spacing:1px;border-top:1px solid {{t.border}};border-bottom:1px solid {{t.border}};padding:14px 10px;\">\n  <span leaf=\"\">{{居中金句}}</span>\n</p>",
+      "params": [
+        "居中金句"
+      ],
+      "variants": 1
+    }
+  },
+  "skeleton": [
+    {
+      "n": 1,
+      "slot": "intro",
+      "note": "1. 开头引言卡片（组件2，纯白 + 上下细线 + 大字金句）"
+    },
+    {
+      "n": 2,
+      "slot": "body",
+      "note": "2. 前言正文（组件6 段落 × N，放 0 10px 边距 section，第一章之前的开场白）"
+    },
+    {
+      "n": 3,
+      "slot": "toc",
+      "note": "3. 前言导读（组件3，3+ 章节时生成，精选 3 看点）"
+    },
+    {
+      "n": 4,
+      "slot": "body",
+      "note": "4. 第一章（组件5 章节标题，margin-top:16px）"
+    },
+    {
+      "n": 5,
+      "slot": "body",
+      "note": "5. 章节分割线（组件4）+ 第二章…第N章（组件5，margin-top:56px）"
+    },
+    {
+      "n": 6,
+      "slot": "body",
+      "note": "6. 结语章（组件5 变体：编号 ∞，英文 THE END）"
+    },
+    {
+      "n": 7,
+      "slot": "body",
+      "note": "7. END 分割线（组件15）"
+    },
+    {
+      "n": 8,
+      "slot": "cta",
+      "note": "8. 尾部签名（组件16）"
+    }
+  ],
+  "recipes": {
+    "观点/深度分析": [
+      "正文6 + 石墨竖条金句8a + 居中金句8d",
+      "极浅灰引用8b、辅助竖条旁注8c"
+    ],
+    "教程/操作指南": [
+      "step-label 10a + 代码块（通用库1a）+ ordered-list 11a",
+      "石墨提示9a、tool-card 10c"
+    ],
+    "盘点/工具清单": [
+      "skill/tool-label 10b + tool-card 10c + pill-list 11b",
+      "数据卡12、标签胶囊13"
+    ],
+    "访谈/人物特稿": [
+      "正文6 + 石墨竖条金句8a（引语）+ timeline 11c（经历脉络）",
+      "居中金句8d、辅助竖条旁注8c"
+    ],
+    "数据复盘/报告": [
+      "数据卡12（两列/三列）+ 表格12 + ordered-list 11a",
+      "石墨提示9a、荧光笔7e"
+    ],
+    "生活/情感随笔": [
+      "正文6 + 居中金句8d + 辅助竖条旁注8c",
+      "石墨竖条金句8a（少量）"
+    ],
+    "案例实战": [
+      "case-label 10a / timeline 11c + step-label 10a",
+      "极浅灰引用8b、踩坑提示9c"
+    ]
+  },
+  "sourceHash": "eb0a23a5"
+}
