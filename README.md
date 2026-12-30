@@ -222,6 +222,8 @@ docs/使用说明.md              # 完整功能说明与常见问题
 
 ## 构建与部署
 
+在线访问：<https://18574913065.github.io/qingyang-typesetting/>。推送到 `main` 后由 GitHub Actions（`.github/workflows/deploy.yml`）自动构建并发布到 GitHub Pages。
+
 `pnpm build` 产出纯静态文件（`dist/`），可直接部署到任意静态托管。需要注意：
 
 - 编辑器、预览、复制、导出均为纯前端逻辑，无需服务端。

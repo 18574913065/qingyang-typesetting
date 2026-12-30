@@ -106,8 +106,8 @@ const SKIN_KEY = 'wx-typeset.template-skin'
  */
 const DEMO_SEED_KEY = 'wx-typeset.demo-images.v1'
 const DEMO_IMAGES = [
-  { id: 'demo-desk', file: '/demo/writing-desk.jpg', name: '书写桌面' },
-  { id: 'demo-magazine', file: '/demo/magazine-spread.jpg', name: '杂志内页' },
+  { id: 'demo-desk', file: `${import.meta.env.BASE_URL}demo/writing-desk.jpg`, name: '书写桌面' },
+  { id: 'demo-magazine', file: `${import.meta.env.BASE_URL}demo/magazine-spread.jpg`, name: '杂志内页' },
 ] as const
 
 function readAsDataUrl(blob: Blob): Promise<string> {

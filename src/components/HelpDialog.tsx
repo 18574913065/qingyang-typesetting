@@ -43,7 +43,7 @@ const START_PATHS: readonly StartPath[] = [
       '点顶部「AI 排版」选技能：「结构重排」按文章类型装配组件、自动配版式与配色；「智能排版」只轻整理结构、加小标题，不放组件（两个技能的区别见下文对照）。',
       '处理完先弹「原文 → 改后」的对照，点「仍然应用」才写入；不满意点「放弃」，正文一个字都不会动。',
     ],
-    shots: [{ src: '/tutorial/step-ai.png', alt: '顶部导航栏的「AI 排版」技能按钮' }],
+    shots: [{ src: `${import.meta.env.BASE_URL}tutorial/step-ai.png`, alt: '顶部导航栏的「AI 排版」技能按钮' }],
     wide: true,
   },
   {
@@ -57,8 +57,8 @@ const START_PATHS: readonly StartPath[] = [
       '两者都只改呈现、不动一个字。',
     ],
     shots: [
-      { src: '/tutorial/step-colors.png', alt: '配色列表，按场景分组' },
-      { src: '/tutorial/step-layout.png', alt: '版式：标准版式与 8 套排版风格' },
+      { src: `${import.meta.env.BASE_URL}tutorial/step-colors.png`, alt: '配色列表，按场景分组' },
+      { src: `${import.meta.env.BASE_URL}tutorial/step-layout.png`, alt: '版式：标准版式与 8 套排版风格' },
     ],
   },
   {
@@ -71,7 +71,7 @@ const START_PATHS: readonly StartPath[] = [
       '确认后整篇替换，并自动切到模板配套的配色与结构（每套封面、章节卡、数据卡长得都不一样）；30 秒内点提示条「撤销」，正文和主题一起退回。',
       '模板里的图片是灰色占位框，套用后在预览里点一下，换成你自己的图就行。',
     ],
-    shots: [{ src: '/tutorial/step-template.png', alt: '模板面板，9 套成稿各带自己的版式' }],
+    shots: [{ src: `${import.meta.env.BASE_URL}tutorial/step-template.png`, alt: '模板面板，9 套成稿各带自己的版式' }],
   },
 ]
 
